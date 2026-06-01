@@ -1,0 +1,2679 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabers Tradicionals d'Almatret</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<!--
+  NOTA WEBMASTER: Enganxar el contingut de #sabers-root a l'editor de pàgina WordPress.
+  Els estils estan prefixats per evitar conflictes amb el tema de l'Ajuntament.
+-->
+<style>
+:root {
+  --sky: #4da6d8;
+  --sky-dark: #2980b2;
+  --sky-light: #e8f4fb;
+  --sky-mid: #b8ddf0;
+  --dark: #23282d;
+  --text: #333;
+  --muted: #777;
+  --border: #e5e5e5;
+  --bg: #fff;
+  --soft: #f5f5f5;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+#sabers-root {
+  font-family: 'Open Sans', Arial, sans-serif;
+  color: #222;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 0 80px;
+}
+
+/* ── STICKY NAV ── */
+#sabers-root .s-nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  display: flex;
+  flex-wrap: wrap;
+  background: var(--dark);
+  border-bottom: 3px solid var(--sky);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+#sabers-root .s-nav a {
+  color: rgba(255,255,255,0.75);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 13px 14px;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -3px;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+#sabers-root .s-nav a:hover,
+#sabers-root .s-nav a.active {
+  color: #fff;
+  border-bottom-color: var(--sky);
+  background: rgba(255,255,255,0.06);
+}
+
+/* ── SECTION WRAPPER ── */
+#sabers-root .s-section {
+  padding: 56px 24px 0;
+  scroll-margin-top: 48px;
+}
+#sabers-root .s-section + .s-section {
+  border-top: 1px solid var(--border);
+  margin-top: 48px;
+}
+
+/* ── SECTION TITLES ── */
+#sabers-root .s-h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#sabers-root .s-h2::after {
+  content: '';
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, var(--sky), transparent);
+}
+#sabers-root .s-sub {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+/* ── BANNER ── */
+#sabers-root .s-banner {
+  background: var(--dark);
+  color: #fff;
+  padding: 52px 32px 44px;
+  position: relative;
+  overflow: hidden;
+}
+#sabers-root .s-banner::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(to right, var(--sky), var(--sky-mid), var(--sky));
+}
+#sabers-root .s-banner-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sky-mid);
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+#sabers-root .s-banner h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  line-height: 1.2;
+}
+#sabers-root .s-banner h1 span { color: var(--sky); }
+#sabers-root .s-banner-why {
+  font-size: 16px;
+  color: #fff;
+  max-width: 680px;
+  margin-bottom: 14px;
+  line-height: 1.75;
+  font-weight: 600;
+  border-left: 3px solid var(--sky);
+  padding-left: 16px;
+}
+#sabers-root .s-banner-sub {
+  font-size: 14px;
+  color: #aac8da;
+  max-width: 620px;
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+#sabers-root .s-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+#sabers-root .s-btn {
+  padding: 9px 18px;
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  border: none;
+  transition: all 0.15s;
+  text-decoration: none;
+  display: inline-block;
+}
+#sabers-root .s-btn-sky { background: var(--sky); color: #fff; }
+#sabers-root .s-btn-sky:hover { background: var(--sky-dark); }
+#sabers-root .s-btn-ghost { background: transparent; color: #ddd; border: 1px solid rgba(255,255,255,0.3); }
+#sabers-root .s-btn-ghost:hover { color: #fff; border-color: #fff; }
+
+/* ── STATS ── */
+#sabers-root .s-stats {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  margin-bottom: 32px;
+}
+#sabers-root .s-stat {
+  background: var(--soft);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--sky);
+  padding: 16px;
+}
+#sabers-root .s-stat-num {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1;
+  margin-bottom: 3px;
+}
+#sabers-root .s-stat-label {
+  font-size: 10px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ── PILLS ── */
+#sabers-root .s-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 24px; }
+#sabers-root .s-pill {
+  padding: 5px 13px;
+  background: var(--sky-light);
+  border: 1px solid var(--sky-mid);
+  font-size: 12px;
+  color: var(--sky-dark);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+#sabers-root .s-pill:hover { background: var(--sky); color: #fff; border-color: var(--sky); }
+
+#sabers-root .s-chip {
+  display: inline-block;
+  padding: 2px 8px;
+  background: var(--sky-light);
+  border: 1px solid var(--sky-mid);
+  font-size: 10.5px;
+  color: var(--sky-dark);
+  margin: 2px;
+  font-weight: 600;
+}
+
+/* ── PARTNERS ── */
+#sabers-root .s-partners { display: flex; flex-wrap: wrap; gap: 7px; margin: 12px 0; }
+#sabers-root .s-partner {
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  font-size: 11.5px;
+  color: var(--muted);
+  background: var(--soft);
+}
+
+/* ── IMG PH ── */
+#sabers-root .s-img-ph {
+  width: 100%;
+  height: 200px;
+  background: var(--soft);
+  border: 1px dashed #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #bbb;
+  font-style: italic;
+  margin: 18px 0;
+}
+
+/* ── INFO BOX ── */
+#sabers-root .s-infobox {
+  background: var(--soft);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--sky);
+  padding: 18px 20px;
+}
+#sabers-root .s-infobox h4 {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+#sabers-root .s-infobox ul { list-style: none; padding: 0; }
+#sabers-root .s-infobox ul li {
+  font-size: 12.5px;
+  color: #555;
+  padding: 3px 0 3px 14px;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+#sabers-root .s-infobox ul li::before {
+  content: '›';
+  position: absolute;
+  left: 0;
+  color: var(--sky);
+  font-weight: 700;
+}
+
+/* ── GRIDS ── */
+#sabers-root .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+#sabers-root .g3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+#sabers-root .g4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
+
+/* ── TIMELINE ── */
+#sabers-root .s-tl { }
+#sabers-root .s-tl-item {
+  display: flex;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+#sabers-root .s-tl-num {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: var(--sky);
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 12px;
+  flex-shrink: 0; margin-top: 2px;
+}
+#sabers-root .s-tl-body h4 { font-weight: 700; font-size: 13px; color: var(--dark); margin-bottom: 2px; }
+#sabers-root .s-tl-body p { font-size: 12.5px; color: var(--muted); }
+
+/* ── ENTREVISTATS ── */
+#sabers-root .s-ent-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  cursor: pointer;
+}
+#sabers-root .s-ent-card:hover {
+  box-shadow: 0 4px 18px rgba(77,166,216,0.15);
+  border-color: var(--sky);
+}
+#sabers-root .s-ent-photo {
+  width: 100%;
+  height: 170px;
+  background: var(--sky-light);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; color: #aaa; font-style: italic;
+  border-bottom: 3px solid var(--sky);
+  position: relative;
+}
+#sabers-root .s-ent-num {
+  position: absolute; top: 10px; left: 10px;
+  background: var(--sky);
+  color: #fff;
+  font-size: 10px; font-weight: 700;
+  padding: 2px 7px;
+  letter-spacing: 0.05em;
+}
+#sabers-root .s-ent-body { padding: 16px 16px 12px; flex: 1; display: flex; flex-direction: column; }
+#sabers-root .s-ent-name { font-size: 15px; font-weight: 700; color: var(--dark); margin-bottom: 2px; }
+#sabers-root .s-ent-obj {
+  font-size: 11px; color: var(--sky-dark); font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.05em;
+  margin-bottom: 10px;
+  display: flex; align-items: center; gap: 6px;
+}
+#sabers-root .s-ent-obj::before {
+  content: '';
+  display: block; width: 20px; height: 1px;
+  background: var(--sky);
+}
+#sabers-root .s-ent-bio {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.75;
+  margin-bottom: 12px;
+  flex: 1;
+}
+#sabers-root .s-ent-temes { margin-bottom: 10px; }
+#sabers-root .s-ent-more {
+  font-size: 11px;
+  color: var(--sky-dark);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex; align-items: center; gap: 5px;
+  margin-top: auto;
+}
+#sabers-root .s-ent-more:hover { color: var(--sky); }
+
+/* ── OBJECTES ── */
+#sabers-root .s-obj-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  transition: box-shadow 0.2s, border-color 0.2s;
+  cursor: pointer;
+}
+#sabers-root .s-obj-card:hover {
+  box-shadow: 0 4px 18px rgba(77,166,216,0.15);
+  border-color: var(--sky);
+}
+#sabers-root .s-obj-img {
+  width: 100%; height: 160px;
+  background: var(--sky-light);
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column; gap: 4px;
+  border-bottom: 2px solid var(--sky-mid);
+  position: relative;
+}
+#sabers-root .s-3d-badge {
+  position: absolute; top: 8px; right: 8px;
+  background: var(--sky); color: #fff;
+  font-size: 9px; padding: 2px 7px;
+  font-weight: 700; letter-spacing: 0.05em;
+}
+#sabers-root .s-obj-body { padding: 16px; }
+#sabers-root .s-obj-name { font-size: 15px; font-weight: 700; color: var(--dark); margin-bottom: 3px; }
+#sabers-root .s-obj-persona { font-size: 11px; color: var(--sky-dark); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
+#sabers-root .s-obj-desc { font-size: 14px; color: #444; line-height: 1.75; margin-bottom: 12px; }
+#sabers-root .s-play-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px;
+  background: var(--sky); color: #fff;
+  border: none; font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 11px; font-weight: 700;
+  cursor: pointer; text-transform: uppercase; letter-spacing: 0.03em;
+  transition: background 0.15s;
+}
+#sabers-root .s-play-btn:hover { background: var(--sky-dark); }
+#sabers-root .s-play-tri {
+  width: 0; height: 0;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: 7px solid #fff;
+}
+
+/* ── CÀPSULES ── */
+#sabers-root .s-filter-wrap {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  background: var(--soft);
+  border: 1px solid var(--border);
+  padding: 14px 16px;
+  margin-bottom: 24px;
+}
+#sabers-root .s-filter-group { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 160px; }
+#sabers-root .s-filter-group label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+#sabers-root .s-filter-field {
+  padding: 7px 10px;
+  border: 1px solid #ccc;
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 13px; color: var(--text);
+  background: #fff;
+}
+#sabers-root .s-filter-field:focus { outline: none; border-color: var(--sky); }
+#sabers-root .s-filter-clear {
+  padding: 7px 14px;
+  background: var(--sky-light);
+  border: 1px solid var(--sky-mid);
+  font-size: 11px; font-weight: 700;
+  color: var(--sky-dark); cursor: pointer;
+  text-transform: uppercase; letter-spacing: 0.04em;
+  align-self: flex-end;
+}
+#sabers-root .s-filter-clear:hover { background: var(--sky); color: #fff; border-color: var(--sky); }
+#sabers-root .s-filter-count {
+  font-size: 11px; color: var(--muted);
+  align-self: flex-end; padding-bottom: 8px;
+  white-space: nowrap;
+}
+
+#sabers-root .s-tema-section { margin-bottom: 18px; }
+#sabers-root .s-tema-hdr {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 14px;
+  background: var(--soft);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--sky);
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.12s;
+}
+#sabers-root .s-tema-hdr:hover { background: var(--sky-light); }
+#sabers-root .s-tema-hdr h3 { font-size: 13px; font-weight: 700; color: var(--dark); flex: 1; }
+#sabers-root .s-tema-count {
+  background: var(--sky); color: #fff;
+  font-size: 10px; font-weight: 700;
+  padding: 2px 7px;
+}
+#sabers-root .s-tema-toggle { color: var(--sky); font-size: 16px; font-weight: 700; min-width: 16px; text-align: center; }
+#sabers-root .s-caps-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 8px;
+  padding: 10px 0 0;
+}
+#sabers-root .s-cap-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: 10px;
+  cursor: pointer;
+  transition: border-color 0.12s, box-shadow 0.12s;
+}
+#sabers-root .s-cap-card:hover { border-color: var(--sky); box-shadow: 0 1px 6px rgba(77,166,216,0.12); }
+#sabers-root .s-cap-vid {
+  width: 100%; height: 60px;
+  background: var(--sky-light);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 7px;
+  border: 1px solid var(--sky-mid);
+}
+#sabers-root .s-cap-title { font-size: 11.5px; font-weight: 700; color: var(--dark); margin-bottom: 2px; }
+#sabers-root .s-cap-per { font-size: 10px; color: var(--sky-dark); font-weight: 700; }
+#sabers-root .s-cap-dur { font-size: 10px; color: var(--muted); }
+
+/* ── FONT SIZE SWITCHER ── */
+#sabers-root .s-nav-spacer { flex: 1; }
+#sabers-root .s-font-switcher {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 14px;
+  border-left: 1px solid rgba(255,255,255,0.12);
+}
+#sabers-root .s-font-label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+#sabers-root .s-font-btns { display: flex; gap: 3px; }
+#sabers-root .s-font-btn {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.65);
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.15s;
+  line-height: 1.2;
+}
+#sabers-root .s-font-btn:hover { background: rgba(255,255,255,0.18); color: #fff; }
+#sabers-root .s-font-btn.active { background: var(--sky); border-color: var(--sky); color: #fff; }
+
+/* Font size variants — CSS custom properties drive all readable text */
+:root { --fs-body: 15px; --fs-cap-title: 12px; --fs-h2: 22px; --fs-node-p: 9px; --fs-node-t: 8px; --fs-node-sub: 7px; }
+#sabers-root.fs-small  { --fs-body: 13px; --fs-cap-title: 11px; --fs-h2: 20px; --fs-node-p: 8px; --fs-node-t: 7px; --fs-node-sub: 6.5px; }
+#sabers-root.fs-normal { --fs-body: 15px; --fs-cap-title: 12px; --fs-h2: 22px; --fs-node-p: 9px; --fs-node-t: 8px; --fs-node-sub: 7px; }
+#sabers-root.fs-large  { --fs-body: 17px; --fs-cap-title: 14px; --fs-h2: 24px; --fs-node-p: 11px; --fs-node-t: 10px; --fs-node-sub: 9px; }
+#sabers-root.fs-xlarge { --fs-body: 20px; --fs-cap-title: 16px; --fs-h2: 27px; --fs-node-p: 13px; --fs-node-t: 11.5px; --fs-node-sub: 10px; }
+
+/* Apply vars to all readable text elements */
+#sabers-root { font-size: var(--fs-body); }
+#sabers-root .s-h2 { font-size: var(--fs-h2); }
+#sabers-root .s-sub { font-size: var(--fs-body); }
+#sabers-root .s-ent-bio,
+#sabers-root .s-obj-desc,
+#sabers-root .s-mat-desc,
+#sabers-root .s-mem-text,
+#sabers-root .s-mem-com-item p,
+#sabers-root .s-banner-why,
+#sabers-root .s-banner-sub,
+#sabers-root .s-edu-hero p,
+#sabers-root .s-tl-body p,
+#sabers-root .s-infobox ul li,
+#sabers-root .s-consent-label,
+#sabers-root .s-mem-nota p { font-size: var(--fs-body); line-height: 1.8; }
+
+/* Caps titles scale too */
+#sabers-root .s-cap-title  { font-size: var(--fs-cap-title); }
+#sabers-root .s-p-cap-n    { font-size: var(--fs-cap-title); }
+#sabers-root .s-mat-name   { font-size: var(--fs-cap-title); }
+
+/* ZOOM CONTROLS (fullscreen only) */
+#sabers-root .s-riz-zoom-ctrls {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 20;
+}
+#sabers-root .s-riz-z-btn {
+  width: 36px; height: 36px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 3px;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.15s;
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+#sabers-root .s-riz-z-btn:nth-child(2) { font-size: 11px; height: 28px; } /* percentage display */
+#sabers-root .s-riz-z-btn:hover { background: rgba(77,166,216,0.35); border-color: var(--sky); }
+
+/* ── RIZOMA CONTAINER & FULLSCREEN ── */
+#sabers-root .s-rizoma-container {
+  background: #0d1117;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #222;
+}
+#sabers-root .s-riz-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: rgba(255,255,255,0.04);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#sabers-root .s-riz-reset-btn {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.55);
+  font-size: 11px; font-weight: 700;
+  padding: 5px 10px; cursor: pointer;
+  font-family: 'Open Sans', Arial, sans-serif;
+  border-radius: 2px;
+  transition: all 0.15s;
+}
+#sabers-root .s-riz-reset-btn:hover { color: #fff; background: rgba(255,255,255,0.14); }
+#sabers-root .s-riz-fs-btn {
+  display: flex; align-items: center; gap: 7px;
+  background: var(--sky);
+  border: none;
+  color: #fff;
+  font-size: 12px; font-weight: 700;
+  padding: 6px 14px; cursor: pointer;
+  font-family: 'Open Sans', Arial, sans-serif;
+  border-radius: 2px;
+  transition: background 0.15s;
+}
+#sabers-root .s-riz-fs-btn:hover { background: var(--sky-dark); }
+
+/* FULLSCREEN MODE — el container es mou al body via JS, fora de #sabers-root */
+.riz-fullscreen-portal {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100dvh !important;
+  max-width: none !important;
+  margin: 0 !important;
+  z-index: 9999 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background: #0d1117 !important;
+  overflow: hidden !important;
+}
+.riz-fullscreen-portal .s-riz-topbar {
+  flex-shrink: 0;
+  width: 100%;
+}
+.riz-fullscreen-portal .s-riz-wrap {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  height: auto !important;
+  width: 100% !important;
+  display: grid !important;
+  grid-template-columns: 1fr 340px !important;
+  grid-template-rows: 1fr !important;
+}
+.riz-fullscreen-portal .s-rizoma-canvas {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+}
+.riz-fullscreen-portal .s-rizoma-panel {
+  height: 100% !important;
+  min-height: 0 !important;
+}
+/* ── RIZOMA PORTAL: quan el container és al body, cal CSS sense #sabers-root ── */
+.riz-fullscreen-portal .s-rizoma-panel {
+  background: #0d1117 !important;
+  border-left: 1px solid rgba(255,255,255,0.08) !important;
+  padding: 20px !important;
+  overflow-y: auto !important;
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+.riz-fullscreen-portal .s-rizoma-panel .empty {
+  font-size: 14px; color: rgba(255,255,255,0.3); font-style: italic;
+  text-align: center; margin-top: 80px; padding: 0 16px; line-height: 1.8;
+}
+.riz-fullscreen-portal .s-panel-name {
+  font-size: 17px; font-weight: 700; color: #fff; margin-bottom: 4px;
+}
+.riz-fullscreen-portal .s-panel-obj {
+  font-size: 12px; color: #4da6d8; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 14px;
+}
+.riz-fullscreen-portal .s-panel-sec {
+  font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.35); font-weight: 700; margin: 14px 0 6px;
+  border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 4px;
+}
+.riz-fullscreen-portal .s-chip {
+  display: inline-block; padding: 3px 9px;
+  background: rgba(77,166,216,0.12); border: 1px solid rgba(77,166,216,0.25);
+  font-size: 11px; color: #7cc4e8; margin: 2px; font-weight: 600;
+}
+.riz-fullscreen-portal .s-p-cap {
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 9px 12px; margin-bottom: 6px;
+  cursor: pointer; background: rgba(255,255,255,0.04);
+  transition: all 0.12s;
+}
+.riz-fullscreen-portal .s-p-cap:hover {
+  border-color: #4da6d8; background: rgba(77,166,216,0.1);
+}
+.riz-fullscreen-portal .s-p-cap-row {
+  display: flex; align-items: center; gap: 10px;
+}
+.riz-fullscreen-portal .s-p-cap-play {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: #4da6d8; display: flex; align-items: center;
+  justify-content: center; flex-shrink: 0;
+}
+.riz-fullscreen-portal .s-play-tri {
+  width: 0; height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid #fff;
+}
+.riz-fullscreen-portal .s-p-cap-n {
+  font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.9);
+}
+.riz-fullscreen-portal .s-legend {
+  display: flex; gap: 14px; font-size: 12px;
+  color: rgba(255,255,255,0.45); flex-wrap: wrap;
+  padding: 10px 0 0;
+}
+.riz-fullscreen-portal .s-leg-dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  display: inline-block; margin-right: 5px;
+}
+.riz-fullscreen-portal .s-riz-reset-btn {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.6);
+  font-size: 12px; font-weight: 700;
+  padding: 6px 12px; cursor: pointer;
+  font-family: 'Open Sans', Arial, sans-serif;
+  border-radius: 2px; transition: all 0.15s;
+}
+.riz-fullscreen-portal .s-riz-reset-btn:hover {
+  color: #fff; background: rgba(255,255,255,0.14);
+}
+.riz-fullscreen-portal .s-riz-fs-btn {
+  display: flex; align-items: center; gap: 7px;
+  background: #4da6d8; border: none; color: #fff;
+  font-size: 13px; font-weight: 700;
+  padding: 7px 16px; cursor: pointer;
+  font-family: 'Open Sans', Arial, sans-serif;
+  border-radius: 2px; transition: background 0.15s;
+}
+.riz-fullscreen-portal .s-riz-fs-btn:hover { background: #2980b2; }
+.riz-fullscreen-portal .s-riz-topbar {
+  background: rgba(255,255,255,0.05) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.08) !important;
+}
+.riz-fullscreen-portal .s-r-tip {
+  position: absolute;
+  background: rgba(255,255,255,0.95);
+  color: #111;
+  padding: 8px 13px;
+  font-size: 13px;
+  pointer-events: none;
+  display: none;
+  max-width: 220px;
+  z-index: 50;
+  border-left: 3px solid #4da6d8;
+  line-height: 1.5;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+.riz-fullscreen-portal .s-r-tip strong {
+  display: block; font-size: 14px; margin-bottom: 3px; color: #23282d;
+}
+/* Zoom controls in fullscreen */
+.riz-fullscreen-portal .s-riz-zoom-ctrls {
+  position: absolute; bottom: 20px; right: 20px;
+  display: flex; flex-direction: column; gap: 5px; z-index: 20;
+}
+.riz-fullscreen-portal .s-riz-z-btn {
+  width: 40px; height: 40px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #fff; font-size: 18px; font-weight: 700;
+  cursor: pointer; border-radius: 3px;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.15s;
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+.riz-fullscreen-portal .s-riz-z-btn:nth-child(2) {
+  font-size: 12px; height: 32px;
+}
+.riz-fullscreen-portal .s-riz-z-btn:hover {
+  background: rgba(77,166,216,0.35); border-color: #4da6d8;
+}
+
+/* Fullscreen node fonts: significativament més grans */
+:root {
+  --fs-node-p-fs: 13px;
+  --fs-node-t-fs: 12px;
+  --fs-node-sub-fs: 10px;
+}
+#s-riz-placeholder {
+  display: none;
+  height: 520px;
+  background: #0d1117;
+  border: 1px solid #222;
+  border-radius: 4px;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.3);
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* ── VIDEO DRAWER (fullscreen only, inside canvas) ── */
+.s-riz-video-drawer {
+  display: none;
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(8,12,18,0.98) 85%, transparent);
+  padding: 16px 20px 20px;
+  z-index: 30;
+  animation: drawerUp 0.25s ease;
+}
+@keyframes drawerUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+.s-rvd-header {
+  display: flex; align-items: flex-start;
+  justify-content: space-between; margin-bottom: 14px;
+}
+.s-rvd-title {
+  font-size: 16px; font-weight: 700;
+  color: var(--drawer-accent, #4da6d8);
+  font-family: 'Open Sans', Arial, sans-serif; margin-bottom: 2px;
+}
+.s-rvd-sub {
+  font-size: 11px; color: rgba(255,255,255,0.4);
+  font-family: 'Open Sans', Arial, sans-serif;
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.s-rvd-close {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.6);
+  width: 28px; height: 28px; border-radius: 50%;
+  cursor: pointer; font-size: 14px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; transition: background 0.15s;
+}
+.s-rvd-close:hover { background: rgba(255,255,255,0.2); color: #fff; }
+.s-rvd-grid {
+  display: flex; gap: 10px;
+  overflow-x: auto; padding-bottom: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.15) transparent;
+}
+.s-rvd-cap {
+  flex-shrink: 0; width: 165px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-top: 2px solid var(--drawer-accent, #4da6d8);
+  cursor: pointer; transition: background 0.15s;
+  overflow: hidden;
+}
+.s-rvd-cap:hover { background: rgba(77,166,216,0.12); }
+.s-rvd-thumb {
+  width: 100%; height: 74px;
+  background: rgba(255,255,255,0.04);
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.s-rvd-play {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  border: 1.5px solid rgba(255,255,255,0.25);
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.15s;
+}
+.s-rvd-cap:hover .s-rvd-play { background: var(--drawer-accent, #4da6d8); border-color: transparent; }
+.s-rvd-num {
+  position: absolute; top: 5px; left: 7px;
+  font-size: 10px; font-weight: 700;
+  color: rgba(255,255,255,0.28);
+  font-family: 'Open Sans', Arial, sans-serif; letter-spacing: 0.05em;
+}
+.s-rvd-info { padding: 8px 10px 10px; }
+.s-rvd-name {
+  font-size: 12px; font-weight: 700;
+  color: rgba(255,255,255,0.9);
+  font-family: 'Open Sans', Arial, sans-serif;
+  line-height: 1.4; margin-bottom: 3px;
+}
+.s-rvd-per {
+  font-size: 10px; color: rgba(255,255,255,0.38);
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+
+/* ── MATERIAL DEST BADGE ── */
+#sabers-root .s-mat-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  flex-wrap: wrap;
+}
+#sabers-root .s-mat-dest-badge {
+  position: absolute;
+  top: 16px; right: 0;
+  font-size: 10px; font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.03em;
+}
+#sabers-root .s-mat-dest-docent { background: #ddeef8; color: #1a5e7a; }
+#sabers-root .s-mat-dest-infant { background: #e8f5e0; color: #2d6b1a; }
+#sabers-root .s-mat-dest-both   { background: #f0eaf8; color: #4a2a7a; }
+
+/* ── RIZOMA CANVAS ── */
+#sabers-root .s-rizoma-wrap { display: grid; grid-template-columns: 1fr 300px; height: 520px; }
+#sabers-root .s-rizoma-canvas {
+  background: #0d1117;
+  height: 100%;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+/* SVG itself: overflow visible so node labels near edges don't clip */
+#sabers-root #s-svg { width: 100%; height: 100%; overflow: visible; }
+#sabers-root .s-r-tip {
+  position: absolute;
+  background: rgba(255,255,255,0.92);
+  color: #111;
+  padding: 7px 11px;
+  font-size: 11px;
+  pointer-events: none;
+  display: none;
+  max-width: 200px;
+  z-index: 50;
+  border-left: 3px solid var(--sky);
+  line-height: 1.5;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+#sabers-root .s-r-tip strong { display: block; font-size: 12px; margin-bottom: 2px; color: var(--dark); }
+#sabers-root .s-rizoma-panel {
+  background: #0d1117;
+  border-left: 1px solid rgba(255,255,255,0.08);
+  padding: 16px;
+  height: 100%;
+  overflow-y: auto;
+}
+#sabers-root .s-rizoma-panel .empty {
+  font-size: 13px; color: rgba(255,255,255,0.3); font-style: italic;
+  text-align: center; margin-top: 60px; padding: 0 12px; line-height: 1.8;
+}
+#sabers-root .s-panel-name { font-size: 14px; font-weight: 700; color: #fff; margin-bottom: 2px; }
+#sabers-root .s-panel-obj { font-size: 10px; color: var(--sky); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 12px; }
+#sabers-root .s-panel-sec {
+  font-size: 9px; text-transform: uppercase; letter-spacing: 0.12em;
+  color: rgba(255,255,255,0.3); font-weight: 700; margin: 12px 0 5px;
+  border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 3px;
+}
+#sabers-root .s-p-cap {
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 7px 10px; margin-bottom: 5px;
+  cursor: pointer; background: rgba(255,255,255,0.04); transition: all 0.12s;
+}
+#sabers-root .s-p-cap:hover { border-color: var(--sky); background: rgba(77,166,216,0.1); }
+#sabers-root .s-p-cap-row { display: flex; align-items: center; gap: 8px; }
+#sabers-root .s-p-cap-play {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--sky); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+#sabers-root .s-p-cap-n { font-size: 11.5px; font-weight: 700; color: rgba(255,255,255,0.85); }
+#sabers-root .s-p-cap-d { font-size: 10px; color: rgba(255,255,255,0.4); }
+#sabers-root .s-legend { display: flex; gap: 18px; margin-top: 0; font-size: 11px; color: rgba(255,255,255,0.45); flex-wrap: wrap; }
+#sabers-root .s-leg-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; margin-right: 4px; }
+
+/* ── EDUCACIÓ ── */
+#sabers-root .s-edu-hero {
+  background: linear-gradient(135deg, var(--dark) 0%, #1a2a3a 100%);
+  color: #fff;
+  padding: 32px;
+  margin-bottom: 28px;
+  border-left: 4px solid var(--sky);
+}
+#sabers-root .s-edu-hero h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+#sabers-root .s-edu-hero p { font-size: 13px; color: #bbb; line-height: 1.7; }
+#sabers-root .s-edu-spaces {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  margin-bottom: 32px;
+}
+#sabers-root .s-edu-space {
+  text-align: center;
+  padding: 20px 12px;
+  background: var(--sky-light);
+  border: 1px solid var(--sky-mid);
+  border-top: 3px solid var(--sky);
+  transition: background 0.15s;
+}
+#sabers-root .s-edu-space:hover { background: var(--sky-mid); }
+#sabers-root .s-edu-space .icon { font-size: 26px; margin-bottom: 8px; }
+#sabers-root .s-edu-space h4 { font-size: 12px; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
+#sabers-root .s-edu-space p { font-size: 11px; color: #555; line-height: 1.5; }
+
+#sabers-root .s-mat-list { }
+#sabers-root .s-mat-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+#sabers-root .s-mat-icon {
+  width: 44px; height: 44px;
+  background: var(--sky-light);
+  border: 1px solid var(--sky-mid);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; flex-shrink: 0;
+}
+#sabers-root .s-mat-body { flex: 1; }
+#sabers-root .s-mat-name { font-size: 15px; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
+#sabers-root .s-mat-desc { font-size: 13px; color: #444; margin-bottom: 6px; line-height: 1.7; }
+#sabers-root .s-mat-tags { display: flex; gap: 5px; flex-wrap: wrap; }
+#sabers-root .s-mat-tag {
+  padding: 2px 8px;
+  background: var(--soft);
+  border: 1px solid var(--border);
+  font-size: 10px; color: var(--muted);
+}
+#sabers-root .s-mat-action { flex-shrink: 0; align-self: center; }
+#sabers-root .s-badge-pend {
+  display: inline-block; padding: 4px 10px;
+  background: #f5f5f5; color: #999;
+  font-size: 10px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.05em;
+  border: 1px solid #ddd;
+}
+#sabers-root .s-badge-avail {
+  display: inline-block; padding: 4px 10px;
+  background: var(--sky); color: #fff;
+  font-size: 10px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.05em;
+  cursor: pointer; border: none;
+}
+#sabers-root .s-badge-avail:hover { background: var(--sky-dark); }
+
+/* ── EDUCACIÓ SUBSECCIONS ── */
+#sabers-root .s-edu-subsec {
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+#sabers-root .s-edu-subsec-hdr {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+#sabers-root .s-edu-subsec-hdr--docent { background: #f0f7fb; border-left: 4px solid var(--sky); }
+#sabers-root .s-edu-subsec-hdr--infant { background: #f5f9f0; border-left: 4px solid #6aaa3f; }
+#sabers-root .s-edu-subsec-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
+#sabers-root .s-edu-subsec-title { font-size: 15px; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
+#sabers-root .s-edu-subsec-desc { font-size: 13px; color: #555; line-height: 1.65; }
+#sabers-root .s-edu-subsec .s-mat-list { padding: 0 20px; }
+#sabers-root .s-edu-subsec .s-mat-item:last-child { border-bottom: none; }
+
+/* ── MEMÒRIA COM FUNCIONA ── */
+#sabers-root .s-mem-com-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 20px 0 28px;
+}
+#sabers-root .s-mem-com-item {
+  display: flex;
+  gap: 12px;
+  background: var(--soft);
+  border: 1px solid var(--border);
+  padding: 16px;
+  align-items: flex-start;
+}
+#sabers-root .s-mem-com-num {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: var(--sky);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+#sabers-root .s-mem-com-item strong { font-size: 13px; color: var(--dark); display: block; margin-bottom: 5px; }
+#sabers-root .s-mem-com-item p { font-size: 13px; color: #555; line-height: 1.65; margin: 0; }
+
+/* ── CONSENTIMENT ── */
+#sabers-root .s-consent-wrap {
+  margin: 14px 0 18px;
+  padding: 14px 16px;
+  background: var(--sky-light);
+  border: 1px solid var(--sky-mid);
+  border-radius: 2px;
+}
+#sabers-root .s-consent-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #333;
+  line-height: 1.65;
+}
+#sabers-root .s-consent-check {
+  width: 18px; height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  accent-color: var(--sky);
+  cursor: pointer;
+}
+
+/* ── MEMÒRIA NOTA ── */
+#sabers-root .s-mem-nota {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--sky-light);
+  border: 1px solid var(--sky-mid);
+  border-left: 3px solid var(--sky);
+  padding: 12px 16px;
+  margin-bottom: 24px;
+  font-size: 13px;
+  color: #555;
+}
+#sabers-root .s-mem-nota-icon { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+#sabers-root .s-mem-form { }
+/* ── MEMÒRIA ── */
+#sabers-root .s-form-lbl {
+  display: block; font-size: 12px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.07em;
+  color: #444; margin-bottom: 5px;
+}
+#sabers-root .s-field {
+  width: 100%; padding: 10px 14px;
+  border: 1px solid #bbb;
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 15px; color: #222;
+  background: #fff; margin-bottom: 16px;
+  line-height: 1.6;
+}
+#sabers-root .s-field:focus { outline: none; border-color: var(--sky); }
+textarea.s-field { resize: vertical; min-height: 90px; }
+#sabers-root .s-submit {
+  padding: 13px 28px;
+  background: var(--sky); color: #fff;
+  border: none; font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 14px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.04em;
+  cursor: pointer; transition: background 0.15s;
+}
+#sabers-root .s-submit:hover { background: var(--sky-dark); }
+#sabers-root .s-mem-item { padding: 14px 0; border-bottom: 1px solid var(--border); }
+#sabers-root .s-mem-hdr { display: flex; align-items: baseline; gap: 8px; margin-bottom: 4px; flex-wrap: wrap; }
+#sabers-root .s-mem-name { font-weight: 700; font-size: 13px; color: var(--dark); }
+#sabers-root .s-mem-lloc { font-size: 11px; color: var(--sky-dark); font-weight: 700; }
+#sabers-root .s-mem-date { font-size: 10px; color: var(--muted); margin-left: auto; }
+#sabers-root .s-mem-text { font-style: italic; color: #444; font-size: 14px; line-height: 1.8; }
+#sabers-root .s-success {
+  display: none; background: #d4edd4; color: #2e6b2e;
+  padding: 10px 14px; font-size: 13px; font-weight: 600;
+  margin-top: 10px; border-left: 3px solid #2e6b2e;
+}
+
+/* ── MODAL ── */
+#s-modal-ov {
+  display: none; position: fixed; inset: 0; z-index: 9999;
+  background: rgba(0,0,0,0.72);
+  align-items: center; justify-content: center;
+}
+#s-modal-ov.open { display: flex; }
+#s-modal-box {
+  background: #fff; width: 92%; max-width: 700px;
+  max-height: 90vh; overflow-y: auto;
+  padding: 28px; position: relative;
+  border-top: 4px solid var(--sky);
+}
+#s-modal-close {
+  position: absolute; top: 12px; right: 16px;
+  background: none; border: none;
+  font-size: 20px; cursor: pointer; color: #aaa; line-height: 1;
+}
+#s-modal-close:hover { color: #333; }
+#sabers-root .s-modal-title { font-size: 18px; font-weight: 700; color: var(--dark); margin-bottom: 2px; }
+#sabers-root .s-modal-sub {
+  font-size: 10px; color: var(--sky-dark); font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 16px;
+}
+#sabers-root .s-3d-view {
+  width: 100%; height: 240px;
+  background: var(--sky-light);
+  border: 1px dashed var(--sky-mid);
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column; gap: 8px;
+  margin-bottom: 14px;
+  color: var(--muted); font-style: italic; font-size: 13px;
+}
+#sabers-root .s-msec {
+  font-size: 9px; text-transform: uppercase; letter-spacing: 0.12em;
+  color: #aaa; font-weight: 700; margin: 12px 0 5px;
+  border-bottom: 1px solid var(--border); padding-bottom: 3px;
+}
+</style>
+</head>
+<body>
+
+<div id="sabers-root">
+
+<!-- ── STICKY NAV ── -->
+<nav class="s-nav" id="s-nav">
+  <a href="#s-inici">Inici</a>
+  <a href="#s-entrevistats">Els Entrevistats</a>
+  <a href="#s-objectes">Els Objectes</a>
+  <a href="#s-capsules">Càpsules Temàtiques</a>
+  <a href="#s-rizoma">Rizoma</a>
+  <a href="#s-educacio">Materials Educatius</a>
+  <a href="#s-memoria">La Teua Memòria</a>
+  <div class="s-nav-spacer"></div>
+  <div class="s-font-switcher" title="Mida de lletra">
+    <span class="s-font-label">A</span>
+    <div class="s-font-btns">
+      <button class="s-font-btn" data-size="small"  onclick="setFontSize('small')"  title="Lletra petita">A<sup>−</sup></button>
+      <button class="s-font-btn active" data-size="normal" onclick="setFontSize('normal')" title="Lletra normal">A</button>
+      <button class="s-font-btn" data-size="large"  onclick="setFontSize('large')"  title="Lletra gran">A<sup>+</sup></button>
+      <button class="s-font-btn" data-size="xlarge" onclick="setFontSize('xlarge')" title="Lletra molt gran">A<sup>++</sup></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════
+     1. INICI
+══════════════════════════════════════════════ -->
+<section class="s-section" id="s-inici" style="padding-top:0;">
+  <div class="s-banner">
+    <div class="s-banner-eyebrow">Patrimoni Cultural Immaterial · Segrià · Lleida</div>
+    <h1>Sabers Tradicionals <span>d'Almatret</span></h1>
+    <p class="s-banner-why">Quan un saber desapareix, desapareix una manera de veure el món. Aquest projecte recull les veus, els objectes i les pràctiques de la vida rural d'Almatret per preservar-los i transmetre'ls a les generacions futures.</p>
+    <p class="s-banner-sub">Escolta els testimonis dels portadors del patrimoni, explora les càpsules temàtiques i descobreix com es vivia al sud del Segrià.</p>
+  </div>
+
+  <div style="padding:32px 24px 0;">
+    <div class="s-stats">
+      <div class="s-stat"><div class="s-stat-num">6</div><div class="s-stat-label">Persones entrevistades</div></div>
+      <div class="s-stat"><div class="s-stat-num">6</div><div class="s-stat-label">Objectes del museu</div></div>
+      <div class="s-stat"><div class="s-stat-num">14</div><div class="s-stat-label">Temàtiques tractades</div></div>
+      <div class="s-stat"><div class="s-stat-num" style="font-size:18px;line-height:1.6;">XX</div><div class="s-stat-label">Càpsules de vídeo</div></div>
+    </div>
+    <h2 class="s-h2">Temàtiques que s'exploren</h2>
+    <p class="s-sub">Clica una temàtica per anar directament a les càpsules de vídeo relacionades</p>
+    <div class="s-pills" id="s-inici-pills"></div>
+    <figure style="margin:24px 0;">
+      <img src="museu_pepe_guillermo.jpg" alt="Interior del Museu Pepe Guillermo d'Almatret" style="width:100%;max-height:400px;object-fit:cover;display:block;">
+      <figcaption style="font-size:11px;color:var(--muted);padding:6px 4px;border-bottom:1px solid var(--border);">Font: Consell Comarcal del Segrià · Interior del Museu Pepe Guillermo, Almatret</figcaption>
+    </figure>
+    <h2 class="s-h2" style="margin-top:28px;">Qui hi participa</h2>
+    <div class="s-partners">
+      <span class="s-partner">Cátedra Pirineus · UdL</span>
+      <span class="s-partner">Ajuntament d'Almatret</span>
+      <span class="s-partner">Museu Pepe Guillermo</span>
+      <span class="s-partner">Centre Almia</span>
+      <span class="s-partner">Escola Otogesa de Maials</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     3. ENTREVISTATS
+══════════════════════════════════════════════ -->
+<section class="s-section" id="s-entrevistats">
+  <h2 class="s-h2">Els Entrevistats</h2>
+  <p class="s-sub">Sis portadors del patrimoni d'Almatret. Cadascun explica la seva memòria i la seva vida vinculada a un objecte del Museu Pepe Guillermo. Clica per veure les càpsules de vídeo.</p>
+  <div class="g3" id="s-ent-grid"></div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     4. OBJECTES
+══════════════════════════════════════════════ -->
+<section class="s-section" id="s-objectes">
+  <h2 class="s-h2">Els Objectes</h2>
+  <p class="s-sub">Cada objecte del Museu Pepe Guillermo és el punt de partida d'una entrevista. Inclou fotografia, escaner 3D interactiu 360°, vídeo breu d'explicació i les càpsules de l'entrevista associada.</p>
+  <div class="g3" id="s-obj-grid"></div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     5. CÀPSULES
+══════════════════════════════════════════════ -->
+<section class="s-section" id="s-capsules">
+  <h2 class="s-h2">Càpsules Temàtiques</h2>
+  <p class="s-sub">Les entrevistes s'han editat en càpsules breus organitzades per temàtica. Usa els filtres per cercar per temàtica, persona o paraula clau.</p>
+
+  <div class="s-filter-wrap">
+    <div class="s-filter-group">
+      <label>Cerca lliure</label>
+      <input class="s-filter-field" id="s-f-q" placeholder="Paraula clau..." oninput="sBuildCaps()">
+    </div>
+    <div class="s-filter-group">
+      <label>Persona</label>
+      <select class="s-filter-field" id="s-f-p" onchange="sBuildCaps()">
+        <option value="">Totes les persones</option>
+      </select>
+    </div>
+    <div class="s-filter-group">
+      <label>Temàtica</label>
+      <select class="s-filter-field" id="s-f-t" onchange="sBuildCaps()">
+        <option value="">Totes les temàtiques</option>
+      </select>
+    </div>
+    <button class="s-filter-clear" onclick="sClearFilters()">✕ Esborrar</button>
+    <span class="s-filter-count" id="s-f-count"></span>
+  </div>
+  <div id="s-caps-container"></div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     6. RIZOMA
+══════════════════════════════════════════════ -->
+<section class="s-section" id="s-rizoma">
+  <h2 class="s-h2">Rizoma de Sabers</h2>
+  <p class="s-sub">Xarxa de connexions entre persones i temàtiques. Clica sobre qualsevol node per destacar les connexions i veure les càpsules associades.</p>
+
+  <div class="s-rizoma-container" id="s-riz-container">
+    <!-- Barra superior del rizoma -->
+    <div class="s-riz-topbar">
+      <div class="s-legend">
+        <span><span class="s-leg-dot" style="background:rgba(77,166,216,0.3);border:1.5px solid #4da6d8;"></span>Persona</span>
+        <span><span class="s-leg-dot" style="background:rgba(255,215,0,0.5);border:1px solid #ffd700;"></span>Temàtica</span>
+        <span style="color:rgba(255,255,255,0.4);font-size:11px;">Clica un node per veure les connexions</span>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button class="s-riz-reset-btn" id="s-riz-reset" onclick="rizReset()" title="Netejar selecció">✕ Netejar</button>
+        <button class="s-riz-fs-btn" id="s-riz-fs-btn" onclick="rizToggleFullscreen()" title="Pantalla completa">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+            <path d="M1 1h4v1.5H2.5V4H1V1zm10 0h4v3h-1.5V2.5H11V1zM1 12h1.5v1.5H4V15H1v-3zm11.5 1.5V12H14v3h-3v-1.5h1.5z"/>
+          </svg>
+          Pantalla completa
+        </button>
+      </div>
+    </div>
+
+    <!-- Canvas + panell lateral -->
+    <div class="s-rizoma-wrap" id="s-riz-wrap">
+      <div class="s-rizoma-canvas" id="s-riz-canvas">
+        <svg id="s-svg"></svg>
+        <div class="s-r-tip" id="s-r-tip"></div>
+      </div>
+      <div class="s-rizoma-panel" id="s-riz-panel">
+        <div class="empty">Clica sobre qualsevol node per veure les connexions i les càpsules associades.</div>
+      </div>
+    </div>
+  </div>
+  <div id="s-riz-placeholder" style="display:none;height:520px;background:#0d1117;border:1px solid #222;border-radius:4px;align-items:center;justify-content:center;color:rgba(255,255,255,0.3);font-style:italic;font-size:14px;">El rizoma està en mode pantalla completa</div>
+</section>
+══════════════════════════════════════════════ -->
+<section class="s-section" id="s-educacio">
+  <h2 class="s-h2">Materials Educatius</h2>
+  <p class="s-sub">Propostes pedagògiques basades en els sabers d'Almatret, amb caràcter lúdic i manipulatiu, i amb mesures d'adaptació per a persones amb discapacitat.</p>
+
+  <div class="s-edu-hero">
+    <h3>Aprendre des del patrimoni viu</h3>
+    <p>Els materials educatius es basen en les càpsules de vídeo i els objectes del Museu Pepe Guillermo. El procés de creació ha implicat l'alumnat del Doble Grau en Educació Infantil i Primària de la UdL i ha estat validat a l'Escola Otogesa de Maials. Els materials es poden usar al museu, a l'aula escolar, al centre Almia o des de casa.</p>
+  </div>
+
+  <!-- FILTRES MATERIALS -->
+  <div class="s-filter-wrap" id="s-edu-filters">
+    <div class="s-filter-group">
+      <label>A qui va destinat</label>
+      <select class="s-filter-field" id="s-ef-dest" onchange="eduFilter()">
+        <option value="">Tothom</option>
+        <option value="docent">Docents i educadors</option>
+        <option value="infant">Infants (6–12 anys)</option>
+      </select>
+    </div>
+    <div class="s-filter-group">
+      <label>Tipus de material</label>
+      <select class="s-filter-field" id="s-ef-tipus" onchange="eduFilter()">
+        <option value="">Tots els tipus</option>
+        <option value="pdf">PDF</option>
+        <option value="video">Vídeo</option>
+        <option value="activitat">Activitat manipulativa</option>
+        <option value="illustracio">Il·lustració imprimible</option>
+      </select>
+    </div>
+    <div class="s-filter-group">
+      <label>Temàtica</label>
+      <select class="s-filter-field" id="s-ef-tema" onchange="eduFilter()">
+        <option value="">Totes les temàtiques</option>
+        <option value="patrimoni">Patrimoni i objectes</option>
+        <option value="vida-quotidiana">Vida quotidiana</option>
+        <option value="pagesia">Pagesia i ramaderia</option>
+        <option value="memoria">Memòria i identitat</option>
+      </select>
+    </div>
+    <button class="s-filter-clear" onclick="eduClear()">✕ Esborrar</button>
+    <span class="s-filter-count" id="s-ef-count"></span>
+  </div>
+
+  <!-- TOTS ELS MATERIALS (amb data-attributes per filtrar) -->
+  <div id="s-mat-all">
+
+    <div class="s-mat-item"
+         data-dest="docent"
+         data-tipus="pdf"
+         data-tema="patrimoni vida-quotidiana pagesia memoria">
+      <div class="s-mat-dest-badge s-mat-dest-docent">👩‍🏫 Docents</div>
+      <div class="s-mat-icon">📋</div>
+      <div class="s-mat-body">
+        <div class="s-mat-name">Guia per al docent</div>
+        <div class="s-mat-desc">Contextualització dels sabers d'Almatret, objectius d'aprenentatge i orientacions metodològiques per a cada activitat. Inclou propostes per a educació formal i no formal.</div>
+        <div class="s-mat-tags"><span class="s-mat-tag">PDF</span><span class="s-mat-tag">Ed. primària</span><span class="s-mat-tag">Ed. no formal</span></div>
+      </div>
+      <div class="s-mat-action"><span class="s-badge-pend">Pròximament</span></div>
+    </div>
+
+    <div class="s-mat-item"
+         data-dest="docent"
+         data-tipus="video pdf"
+         data-tema="patrimoni vida-quotidiana pagesia memoria">
+      <div class="s-mat-dest-badge s-mat-dest-docent">👩‍🏫 Docents</div>
+      <div class="s-mat-icon">🎥</div>
+      <div class="s-mat-body">
+        <div class="s-mat-name">Selecció de càpsules per a l'aula</div>
+        <div class="s-mat-desc">Fragments audiovisuals de les entrevistes triats i contextualitzats per a l'ús pedagògic. Inclou fitxa didàctica per a cada càpsula amb preguntes guia i connexions curriculars.</div>
+        <div class="s-mat-tags"><span class="s-mat-tag">Vídeo + PDF</span><span class="s-mat-tag">Ed. primària</span><span class="s-mat-tag">Ed. secundària</span></div>
+      </div>
+      <div class="s-mat-action"><span class="s-badge-pend">Pròximament</span></div>
+    </div>
+
+    <div class="s-mat-item"
+         data-dest="docent infant"
+         data-tipus="pdf"
+         data-tema="patrimoni pagesia">
+      <div class="s-mat-dest-badge s-mat-dest-both">👩‍🏫🧒 Docents i infants</div>
+      <div class="s-mat-icon">🏺</div>
+      <div class="s-mat-body">
+        <div class="s-mat-name">Fitxes dels objectes</div>
+        <div class="s-mat-desc">Descripció, context i curiositats de cada objecte del museu, amb imatges i qüestions per a la reflexió. Útils com a recurs introductori o per a visites al museu.</div>
+        <div class="s-mat-tags"><span class="s-mat-tag">PDF</span><span class="s-mat-tag">Museu</span><span class="s-mat-tag">Aula</span></div>
+      </div>
+      <div class="s-mat-action"><span class="s-badge-pend">Pròximament</span></div>
+    </div>
+
+    <div class="s-mat-item"
+         data-dest="infant"
+         data-tipus="activitat pdf"
+         data-tema="patrimoni vida-quotidiana pagesia memoria">
+      <div class="s-mat-dest-badge s-mat-dest-infant">🧒 Infants (6–12 anys)</div>
+      <div class="s-mat-icon">🎲</div>
+      <div class="s-mat-body">
+        <div class="s-mat-name">Activitat manipulativa principal</div>
+        <div class="s-mat-desc">Proposta seleccionada i validada a l'Escola Otogesa de Maials. De caràcter lúdic, amb mesures d'adaptació per a necessitats diverses. Inclou instruccions per al docent i el material de l'alumne.</div>
+        <div class="s-mat-tags"><span class="s-mat-tag">PDF</span><span class="s-mat-tag">6–12 anys</span><span class="s-mat-tag">Aula · Museu · Almia</span></div>
+      </div>
+      <div class="s-mat-action"><span class="s-badge-pend">Pròximament</span></div>
+    </div>
+
+    <div class="s-mat-item"
+         data-dest="infant"
+         data-tipus="pdf"
+         data-tema="patrimoni vida-quotidiana pagesia memoria">
+      <div class="s-mat-dest-badge s-mat-dest-infant">🧒 Infants (6–12 anys)</div>
+      <div class="s-mat-icon">📝</div>
+      <div class="s-mat-body">
+        <div class="s-mat-name">Quadern de l'alumne</div>
+        <div class="s-mat-desc">Material de suport i registre per a l'alumnat durant les activitats. Dissenyat per ser usat de manera autònoma o acompanyada, al museu, a l'aula o des de casa.</div>
+        <div class="s-mat-tags"><span class="s-mat-tag">PDF imprimible</span><span class="s-mat-tag">6–12 anys</span></div>
+      </div>
+      <div class="s-mat-action"><span class="s-badge-pend">Pròximament</span></div>
+    </div>
+
+    <div class="s-mat-item"
+         data-dest="infant"
+         data-tipus="illustracio pdf"
+         data-tema="patrimoni pagesia">
+      <div class="s-mat-dest-badge s-mat-dest-infant">🧒 Infants (6–12 anys)</div>
+      <div class="s-mat-icon">📐</div>
+      <div class="s-mat-body">
+        <div class="s-mat-name">Il·lustracions dels objectes per imprimir</div>
+        <div class="s-mat-desc">Rèpliques il·lustrades dels objectes del museu per a activitats de reconeixement, classificació i reflexió a l'aula.</div>
+        <div class="s-mat-tags"><span class="s-mat-tag">PDF imprimible</span><span class="s-mat-tag">6–12 anys</span><span class="s-mat-tag">Aula</span></div>
+      </div>
+      <div class="s-mat-action"><span class="s-badge-pend">Pròximament</span></div>
+    </div>
+
+  </div>
+  <div id="s-edu-nores" style="display:none;padding:24px 0;color:#aaa;font-style:italic;">Cap material coincideix amb els filtres seleccionats.</div>
+</section>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     8. MEMÒRIA
+══════════════════════════════════════════════ -->
+<section class="s-section" id="s-memoria">
+  <h2 class="s-h2">La Teua Memòria</h2>
+  <p class="s-sub">La memòria col·lectiva d'un poble no pertany a ningú en concret — pertany a tothom. Comparteix el teu record i fes-lo part d'aquest arxiu viu.</p>
+
+  <div class="s-mem-com-grid">
+    <div class="s-mem-com-item">
+      <div class="s-mem-com-num">1</div>
+      <div>
+        <strong>Que pots compartir?</strong>
+        <p>Qualsevol record vinculat a Almatret i als seus sabers: una anècdota familiar, un ofici que vas aprendre, una festa que recordes, una eina que vas usar, una paraula que ja no se sent...</p>
+      </div>
+    </div>
+    <div class="s-mem-com-item">
+      <div class="s-mem-com-num">2</div>
+      <div>
+        <strong>Qui pot participar?</strong>
+        <p>Tothom: veïns i veïnes d'Almatret, familiars que van marxar, docents que hi treballen, alumnes que ho han après a l'escola, investigadors o simplement persones que estimen aquest patrimoni.</p>
+      </div>
+    </div>
+    <div class="s-mem-com-item">
+      <div class="s-mem-com-num">3</div>
+      <div>
+        <strong>Que passa amb el teu record?</strong>
+        <p>L'equip del projecte el revisa i, si dones el teu consentiment, l'afegeix a aquesta pàgina. Alguns records seleccionats podran formar part dels materials educatius o de l'arxiu patrimonial del projecte.</p>
+      </div>
+    </div>
+  </div>
+
+  <!--
+    ══════════════════════════════════════
+    NOTA WEBMASTER – COM FUNCIONA FORMSPREE
+    ══════════════════════════════════════
+    1. Crea un compte gratuït a https://formspree.io
+    2. Crea un nou formulari → copia el teu endpoint (ex: https://formspree.io/f/XXXXXXXX)
+    3. Substitueix l'acció del formulari a sota: action="https://formspree.io/f/XXXXXXXX"
+    4. Activa l'opció "Require email confirmation" al panell de Formspree per tenir
+       un sistema d'aprovació: cada enviament et arribarà per email i tu decideixes
+       si el publiques manualment afegint-lo a la llista de sota.
+    5. Pla gratuït: fins a 50 enviaments/mes. Suficient per a aquest projecte.
+    ══════════════════════════════════════
+  -->
+
+  <div class="s-mem-nota">
+    <span class="s-mem-nota-icon">ℹ️</span>
+    <p>Els records es revisen per l'equip del projecte abans de publicar-se. Mai s'usaran amb finalitats comercials ni es compartiran amb tercers sense el teu consentiment explícit.</p>
+  </div>
+
+  <form class="s-mem-form" id="s-mem-form"
+        action="https://formspree.io/f/XXXXXXXX"
+        method="POST">
+
+    <!-- Camp ocult per identificar el formulari -->
+    <input type="hidden" name="_subject" value="Nova memòria - Sabers Tradicionals d'Almatret">
+    <input type="hidden" name="_language" value="ca">
+
+    <div class="g2" style="margin-bottom:0;">
+      <div>
+        <label class="s-form-lbl" for="s-m-nom">Nom i cognoms *</label>
+        <input class="s-field" id="s-m-nom" name="nom" required placeholder="El teu nom">
+      </div>
+      <div>
+        <label class="s-form-lbl" for="s-m-lloc">D'on ets?</label>
+        <input class="s-field" id="s-m-lloc" name="lloc" placeholder="Municipi o comarca">
+      </div>
+    </div>
+
+    <label class="s-form-lbl" for="s-m-tema">Temàtica relacionada (opcional)</label>
+    <select class="s-field" id="s-m-tema" name="tematica">
+      <option value="">Selecciona una temàtica...</option>
+      <option>Origen del museu</option><option>Educació</option><option>Pagesia i ramaderia</option>
+      <option>Indústria</option><option>Política</option><option>Festes i tradicions</option>
+      <option>Demografia</option><option>Oci</option><option>Rol dona</option>
+      <option>Serveis</option><option>Comunicacions</option><option>Guerra Civil i dictadura</option>
+      <option>Religió</option><option>Missatge a les noves generacions</option><option>Altre</option>
+    </select>
+
+    <label class="s-form-lbl" for="s-m-text">El teu record o memòria *</label>
+    <textarea class="s-field" id="s-m-text" name="record" required
+              placeholder="Explica'ns el teu record o la teva relació amb algun dels sabers d'Almatret..."></textarea>
+
+    <div class="s-consent-wrap">
+      <label class="s-consent-label">
+        <input type="checkbox" name="consentiment" required class="s-consent-check">
+        <span>Dono el meu consentiment perquè l'equip del projecte publiqui aquest record a la pàgina web i, si s'escau, l'incorpori als materials educatius relacionats amb el projecte Sabers Tradicionals d'Almatret. *</span>
+      </label>
+    </div>
+
+    <!-- Anti-spam honeypot (Formspree l'ignora si és buit) -->
+    <input type="text" name="_gotcha" style="display:none">
+
+    <button type="submit" class="s-submit" id="s-submit-btn">Compartir la meva memòria</button>
+  </form>
+
+  <div class="s-success" id="s-success-msg" style="display:none;">
+    Gràcies! Hem rebut el teu record. Un cop revisat per l'equip del projecte, apareixerà en aquesta pàgina.
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       MEMÒRIES APROVADES
+       Cada memòria aprovada s'afegeix manualment aquí per l'equip.
+       Format de cada entrada:
+       <div class="s-mem-item">
+         <div class="s-mem-hdr">
+           <span class="s-mem-name">Nom Cognom</span>
+           <span class="s-mem-lloc">Lloc</span>
+           <span class="s-mem-date">Mes Any</span>
+         </div>
+         <p class="s-mem-text">"Text del record..."</p>
+         <div style="margin-top:4px;"><span class="s-chip">Temàtica</span></div>
+       </div>
+  ══════════════════════════════════════════════ -->
+  <div id="s-mem-list" style="margin-top:36px;">
+    <h2 class="s-h2">Records compartits</h2>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:20px;font-style:italic;">Aquí apareixeran els records de les persones que estimen Almatret i el seu patrimoni.</p>
+    <!-- Les entrades aprovades s'afegiran aquí -->
+  </div>
+</section>
+
+</div><!-- /sabers-root -->
+
+<!-- MODAL -->
+<div id="s-modal-ov" onclick="sCloseModal(event)">
+  <div id="s-modal-box">
+    <button id="s-modal-close" onclick="sCloseModalBtn()">✕</button>
+    <div id="s-modal-cnt"></div>
+  </div>
+</div>
+
+<script>
+/* ════════════════════ DATA ════════════════════ */
+const TEMES = [
+  "Origen del museu","Educació","Pagesia i ramaderia","Indústria","Política",
+  "Festes i tradicions","Demografia","Oci","Rol dona","Serveis",
+  "Comunicacions","Guerra Civil i dictadura","Religió","Missatge a les noves generacions"
+];
+
+const ENT = [
+  // Nota: Josep Duaigües és el propietari del museu. Les seves càpsules es pendents de confirmar
+  // les 6 entrevistes principals segueixen el PDF de temàtiques (doc índex 3)
+  {id:1, nom:"Josep Mª Teixidó", edat:"73 anys", objecte:"Falç i esclopet", lloc:"Ajuntament",
+   bio:"Té 73 anys i és d'Almatret. Va estudiar a l'escola del poble fins als 14 anys. Al llarg de la seva vida s'ha dedicat a la pagesia i ha treballat a la central nuclear d'Ascó —primer durant la construcció, després en funcionament. També va treballar per Sorigué a la mina, igual que el seu pare. Va ser el primer alcalde democràtic d'Almatret durant quatre anys.",
+   obj_desc:"La falç era l'eina principal de la sega del cereal i l'esclopet el pedernal per esmolar-la. Junts evoquen les temporades de sega col·lectiva que reunien famílies de tot el poble. L'objecte connecta directament la memòria agrícola d'Almatret amb la vida communal i els ritmes de la natura.",
+   temes:["Origen del museu","Educació","Pagesia i ramaderia","Indústria","Política","Festes i tradicions","Demografia","Missatge a les noves generacions"],
+   caps:[
+     {t:"Origen del museu",tema:"Origen del museu"},
+     {t:"Educació: l'escola d'Almatret",tema:"Educació"},
+     {t:"Pagesia: la sega i el camp",tema:"Pagesia i ramaderia"},
+     {t:"Indústria: la central nuclear d'Ascó i la mina",tema:"Indústria"},
+     {t:"Política: el primer alcalde democràtic",tema:"Política"},
+     {t:"Festes i tradicions",tema:"Festes i tradicions"},
+     {t:"Demografia: el despoblament",tema:"Demografia"},
+     {t:"Missatge a les noves generacions",tema:"Missatge a les noves generacions"}
+   ]},
+  {id:2, nom:"Ma. Tere Tamarit", edat:"67 anys", objecte:"Rentador de fusta", lloc:"Safareig",
+   bio:"Té 67 anys i és d'Almatret. Va estudiar fins als 14 anys a l'escola mixta del poble. El seu pare era miner i ella s'ha dedicat a ajudar al tros (pagesa) fins a la jubilació. El seu pare va ser alcalde accidental l'any 1975. Recorda molt vividament la vida de les dones al camp, els serveis del poble i els canvis comunicatius que va viure la família.",
+   obj_desc:"El rentador de fusta era l'eina indispensable per fer la bugada al safareig comunal. Cada peça porta les marques d'hores de feina col·lectiva de les dones del poble. El safareig, on es gravaria l'entrevista, és un dels espais patrimonials més emblemàtics d'Almatret i el seu ús és un testimoni del rol de la dona a la vida quotidiana.",
+   temes:["Educació","Oci","Indústria","Rol dona","Serveis","Comunicacions","Guerra Civil i dictadura","Missatge a les noves generacions"],
+   caps:[
+     {t:"Educació: l'escola mixta",tema:"Educació"},
+     {t:"Oci: la infància al carrer",tema:"Oci"},
+     {t:"Indústria: la mineria al poble",tema:"Indústria"},
+     {t:"Rol de la dona: al camp i a casa",tema:"Rol dona"},
+     {t:"Serveis: la perruqueria i altres",tema:"Serveis"},
+     {t:"Comunicacions: el telèfon i la televisió",tema:"Comunicacions"},
+     {t:"Guerra Civil i dictadura",tema:"Guerra Civil i dictadura"},
+     {t:"Missatge a les noves generacions",tema:"Missatge a les noves generacions"}
+   ]},
+  {id:3, nom:"Josep Mª Pujol", edat:"75 anys", objecte:"Llum de carbur", lloc:"Mina",
+   bio:"Té 75 anys i és d'Almatret. Va estudiar fins als 14 anys; dels 14 als 27 va exercir de pagès, i dels 27 als 42 va treballar a la mina del Lluc (camí de Mequinença). També s'ha dedicat a construir murs de pedra seca. De petit va fer teatre al centre republicà, que després de la Guerra Civil va passar a dir-se Acció Catòlica.",
+   obj_desc:"El llum de carbur era la font de llum portàtil essencial abans de l'electricitat: funcionava amb acetilè generat per la reacció del carbur de calci amb l'aigua. A Almatret era imprescindible tant a les mines com als domicilis. L'olor característica del carbur és un dels records més vívids de tots els testimonis del poble.",
+   temes:["Educació","Oci","Pagesia i ramaderia","Serveis","Indústria","Guerra Civil i dictadura","Missatge a les noves generacions"],
+   caps:[
+     {t:"Educació: l'escola i el teatre",tema:"Educació"},
+     {t:"Oci: jocs i vida social",tema:"Oci"},
+     {t:"Pagesia i ramaderia: el camp i la pedra seca",tema:"Pagesia i ramaderia"},
+     {t:"Serveis: comerciants del poble",tema:"Serveis"},
+     {t:"Indústria: la mina del Lluc",tema:"Indústria"},
+     {t:"Guerra Civil i dictadura: la postguerra",tema:"Guerra Civil i dictadura"},
+     {t:"Missatge a les noves generacions",tema:"Missatge a les noves generacions"}
+   ]},
+  {id:4, nom:"Josep Vilà Mor", edat:"82 anys", objecte:"Pica i jerro", lloc:"Casa del metge",
+   bio:"Té 82 anys i és d'Almatret. Va estudiar als Maristes de Lleida intern fins als 16 anys —es quedaven tot el trimestre a Lleida perquè hi havia dues hores d'autobús fins al poble. Als 18 anys es va treure el carnet de conduir amb el cotxe de casa. El metge del poble era cosí germà del seu pare. Ha exercit de pagès i ramader (gallines i porcs) fins que es va prejubilar als 60 anys.",
+   obj_desc:"La pica i el jerro formen part del mobiliari sanitari de la casa del metge d'Almatret. Evoquen un temps en què el metge era una figura central de la comunitat i la salut del poble depenia de la seva presència física. L'objecte connecta la memòria de la ramaderia, la salut i els serveis bàsics que van arribar tardanament al municipi.",
+   temes:["Educació","Comunicacions","Serveis","Pagesia i ramaderia","Guerra Civil i dictadura","Missatge a les noves generacions"],
+   caps:[
+     {t:"Educació: estudiar als Maristes de Lleida",tema:"Educació"},
+     {t:"Comunicacions: transport i desplaçaments",tema:"Comunicacions"},
+     {t:"Serveis: el metge i l'aigua corrent",tema:"Serveis"},
+     {t:"Pagesia i ramaderia: gallines i porcs",tema:"Pagesia i ramaderia"},
+     {t:"Guerra Civil i dictadura",tema:"Guerra Civil i dictadura"},
+     {t:"Missatge a les noves generacions",tema:"Missatge a les noves generacions"}
+   ]},
+  {id:5, nom:"Francisco Tamarit", edat:"83 anys", objecte:"Fulla i màquina d'afeitar", lloc:"Mural de La Societat",
+   bio:"Té 83 anys i és d'Almatret. Va estudiar al poble fins als 14 anys i va ser escolanet molts anys. Des dels 14 anys va treballar a la fàbrica de ciment fins a la mili. Després va exercir d'auxiliar administratiu i se'n va anar a treballar a Barcelona, tornant al poble en jubilar-se als 64 anys. La seva mare era modista, ell ha estat músic d'orquestra tocant el saxo i el violí —cada setmana feien ball al poble— i també va jugar a futbol.",
+   obj_desc:"La fulla i la màquina d'afeitar manual eren els instruments bàsics de la barberia tradicional. A Almatret hi havia dos barbers, i la barberia era molt més que un servei: era l'espai de trobada, conversa i vida social masculina del poble. Aquests objectes obren la memòria als oficis, les relacions socials i el ritme de la vida comunitària.",
+   temes:["Educació","Religió","Serveis","Indústria","Guerra Civil i dictadura","Oci","Demografia","Missatge a les noves generacions"],
+   caps:[
+     {t:"Educació i religió: escolanet i escola",tema:"Educació"},
+     {t:"Religió: l'església i les tradicions",tema:"Religió"},
+     {t:"Serveis: la mare modista i els oficis",tema:"Serveis"},
+     {t:"Indústria: la fàbrica de ciment",tema:"Indústria"},
+     {t:"Guerra Civil i dictadura: el servei militar",tema:"Guerra Civil i dictadura"},
+     {t:"Oci: balls, música i futbol",tema:"Oci"},
+     {t:"Demografia: marxar a Barcelona per treballar",tema:"Demografia"},
+     {t:"Missatge a les noves generacions",tema:"Missatge a les noves generacions"}
+   ]},
+  {id:6, nom:"Araceli Miarnau", edat:"—", objecte:"Piló i ganivets", lloc:"Carnisseria Dèlia",
+   bio:"És d'Almatret i és la titular de la Carnisseria Dèlia, un dels establiments més emblemàtics del poble. Recorda la vida de les dones, l'ambient de les carnisseries i botigues, les tradicions de la matança del porc i les festes que marcaven el ritme de l'any. El seu testimoni és especialment valuós per entendre el paper de la dona en el comerç local i la vida festiva d'Almatret.",
+   obj_desc:"El piló de fusta i els ganivets de carnisser de la Carnisseria Dèlia representen un comerç que era molt més que un punt de venda: era un lloc de trobada, d'intercanvi i de cultura gastronòmica. A Almatret hi va haver fins a tres carnisseries. La matança del porc, vinculada a aquests objectes, era un ritual comunitari que implicava tot el poble i marcava el calendari festiu.",
+   temes:["Serveis","Rol dona","Pagesia i ramaderia","Festes i tradicions","Oci","Missatge a les noves generacions"],
+   caps:[
+     {t:"Serveis: carnisseries i botigues del poble",tema:"Serveis"},
+     {t:"Rol de la dona: anar a comprar i al ball",tema:"Rol dona"},
+     {t:"Pagesia i ramaderia: granges i matadero",tema:"Pagesia i ramaderia"},
+     {t:"Festes i tradicions: la matança del porc i la Festa Major",tema:"Festes i tradicions"},
+     {t:"Oci: el ball, jugar al carrer, la discoteca",tema:"Oci"},
+     {t:"Missatge a les noves generacions",tema:"Missatge a les noves generacions"}
+   ]}
+];
+
+/* ════════════════════ INIT ════════════════════ */
+function init() {
+  // Pills inici
+  const pw = document.getElementById('s-inici-pills');
+  TEMES.forEach(t => {
+    const el = document.createElement('span');
+    el.className = 's-pill';
+    el.textContent = t;
+    el.onclick = () => {
+      document.getElementById('s-capsules').scrollIntoView({behavior:'smooth'});
+      setTimeout(() => { document.getElementById('s-f-t').value = t; sBuildCaps(); }, 400);
+    };
+    pw.appendChild(el);
+  });
+
+  // Populate selects
+  const selP = document.getElementById('s-f-p');
+  ENT.forEach(e => {
+    const o = document.createElement('option');
+    o.value = e.nom; o.textContent = e.nom;
+    selP.appendChild(o);
+  });
+  const selT = document.getElementById('s-f-t');
+  TEMES.forEach(t => {
+    const o = document.createElement('option');
+    o.value = t; o.textContent = t;
+    selT.appendChild(o);
+  });
+
+  buildEntrevistats();
+  buildObjectes();
+  sBuildCaps();
+  initRizoma();
+}
+
+/* ════════════════════ ENTREVISTATS ════════════════════ */
+function buildEntrevistats() {
+  const grid = document.getElementById('s-ent-grid');
+  grid.innerHTML = '';
+  ENT.forEach((e, i) => {
+    const c = document.createElement('div');
+    c.className = 's-ent-card';
+    c.innerHTML = `
+      <div class="s-ent-photo">
+        <span class="s-ent-num">Entrevistat ${i+1}</span>
+        [ Foto de ${e.nom} ]
+      </div>
+      <div class="s-ent-body">
+        <div class="s-ent-name">${e.nom}</div>
+        <div class="s-ent-obj">${e.objecte}${e.edat && e.edat !== '—' ? ` · ${e.edat}` : ''}</div>
+        <div class="s-ent-bio">${e.bio}</div>
+        <div class="s-ent-temes">${e.temes.slice(0,4).map(t=>`<span class="s-chip">${t}</span>`).join('')}${e.temes.length>4?`<span class="s-chip">+${e.temes.length-4}</span>`:''}</div>
+        <button class="s-ent-more" onclick="openEntModal(${e.id})">
+          Veure càpsules <span style="font-size:14px;">→</span>
+        </button>
+      </div>`;
+    grid.appendChild(c);
+  });
+}
+
+function openEntModal(id) {
+  const e = ENT.find(x => x.id === id);
+  const caps = e.caps.map(c => capItemHtml(c)).join('');
+  document.getElementById('s-modal-cnt').innerHTML = `
+    <div class="s-modal-title">${e.nom}</div>
+    <div class="s-modal-sub">${e.objecte} · ${e.lloc}</div>
+    <div class="s-img-ph" style="height:150px;">[ Foto de ${e.nom} ]</div>
+    <p style="font-size:13px;color:#555;line-height:1.7;margin-bottom:16px;">${e.bio}</p>
+    <div class="s-msec">Temàtiques tractades</div>
+    <div style="margin-bottom:14px;">${e.temes.map(t=>`<span class="s-chip">${t}</span>`).join('')}</div>
+    <div class="s-msec">Càpsules de vídeo (${e.caps.length})</div>
+    <div style="display:flex;flex-direction:column;gap:5px;">${caps}</div>`;
+  document.getElementById('s-modal-ov').classList.add('open');
+}
+
+/* ════════════════════ OBJECTES ════════════════════ */
+function buildObjectes() {
+  const grid = document.getElementById('s-obj-grid');
+  grid.innerHTML = '';
+  ENT.forEach(e => {
+    const c = document.createElement('div');
+    c.className = 's-obj-card';
+    c.innerHTML = `
+      <div class="s-obj-img">
+        <div style="text-align:center;">
+          <div style="font-size:10px;color:#aaa;font-style:italic;margin-bottom:4px;">Il·lustració / Fotografia</div>
+          <strong style="font-size:12px;color:#555;">${e.objecte}</strong>
+        </div>
+      </div>
+      <div class="s-obj-body">
+        <div class="s-obj-name">${e.objecte}</div>
+        <div class="s-obj-persona">${e.nom}</div>
+        <div class="s-obj-desc">${e.obj_desc}</div>
+        <button class="s-play-btn" onclick="openObjModal(${e.id})">
+          <span class="s-play-tri"></span> Vídeo i càpsules
+        </button>
+      </div>`;
+    grid.appendChild(c);
+  });
+}
+
+function openObjModal(id) {
+  const e = ENT.find(x => x.id === id);
+  const caps = e.caps.map(c => capItemHtml(c)).join('');
+  document.getElementById('s-modal-cnt').innerHTML = `
+    <div class="modal-title">${e.objecte}</div>
+    <div class="s-modal-sub">${e.nom} · ${e.lloc}</div>
+    <div class="s-img-ph" style="height:180px;">[ Il·lustració / fotografia de l'objecte ]</div>
+    <div style="margin-bottom:12px;"><button class="s-play-btn"><span class="s-play-tri"></span> Vídeo breu d'explicació de l'objecte</button></div>
+    <p style="font-size:13px;color:#555;line-height:1.7;margin-bottom:16px;">${e.obj_desc}</p>
+    <div class="s-msec">Càpsules de vídeo de l'entrevista (${e.caps.length})</div>
+    <div style="display:flex;flex-direction:column;gap:5px;">${caps}</div>
+    <div class="s-msec" style="margin-top:12px;">Temàtiques tractades</div>
+    <div>${e.temes.map(t=>`<span class="s-chip">${t}</span>`).join('')}</div>`;
+  document.getElementById('s-modal-ov').classList.add('open');
+}
+
+function capItemHtml(c) {
+  return `<div class="s-p-cap"><div class="s-p-cap-row"><div class="s-p-cap-play"><div class="s-play-tri"></div></div><div><div class="s-p-cap-n">${c.t}</div></div></div></div>`;
+}
+
+/* ════════════════════ CÀPSULES ════════════════════ */
+function sBuildCaps() {
+  const q = (document.getElementById('s-f-q').value || '').toLowerCase();
+  const fp = document.getElementById('s-f-p').value;
+  const ft = document.getElementById('s-f-t').value;
+  const container = document.getElementById('s-caps-container');
+  container.innerHTML = '';
+  let totalCaps = 0;
+
+  TEMES.forEach(t => {
+    if (ft && ft !== t) return;
+    const caps = [];
+    ENT.forEach(e => {
+      if (fp && fp !== e.nom) return;
+      if (!e.temes.includes(t)) return;
+      // Find the cap matching this tema
+      const cap = e.caps.find(c => c.tema === t);
+      if (!cap) return;
+      if (q && !t.toLowerCase().includes(q) && !e.nom.toLowerCase().includes(q) && !cap.t.toLowerCase().includes(q)) return;
+      caps.push({...cap, persona: e.nom, eid: e.id});
+    });
+    if (caps.length === 0) return;
+    totalCaps += caps.length;
+    const sec = document.createElement('div');
+    sec.className = 's-tema-section';
+    sec.innerHTML = `
+      <div class="s-tema-hdr" onclick="var b=this.nextElementSibling;var open=b.style.display!=='none';b.style.display=open?'none':'grid';this.querySelector('.s-tema-toggle').textContent=open?'+':'−'">
+        <h3>${t}</h3>
+        <span class="s-tema-count">${caps.length}</span>
+        <span class="s-tema-toggle">−</span>
+      </div>
+      <div class="s-caps-grid">
+        ${caps.map(c => `
+          <div class="s-cap-card">
+            <div class="s-cap-vid"><div class="s-play-tri" style="border-left-color:var(--sky);border-top-width:16px;border-bottom-width:16px;border-left-width:26px;"></div></div>
+            <div class="s-cap-title">${c.t}</div>
+            <div class="s-cap-per">${c.persona}</div>
+          </div>`).join('')}
+      </div>`;
+    container.appendChild(sec);
+  });
+
+  document.getElementById('s-f-count').textContent = totalCaps > 0 ? `${totalCaps} càpsula${totalCaps !== 1 ? 's' : ''}` : '';
+  if (container.innerHTML === '') container.innerHTML = '<p style="color:#aaa;font-style:italic;padding:16px 0;">Cap resultat per als filtres actuals.</p>';
+}
+
+function sClearFilters() {
+  document.getElementById('s-f-q').value = '';
+  document.getElementById('s-f-p').value = '';
+  document.getElementById('s-f-t').value = '';
+  sBuildCaps();
+}
+
+/* ════════════════════ RIZOMA ════════════════════ */
+let rizAnimFrame = null;
+let rizNodes = [];
+let rizEdges = [];
+let rizSelected = null;
+
+// Zoom & pan state
+let rizZoom = 1;
+let rizPanX = 0;
+let rizPanY = 0;
+let rizIsDragging = false;
+let rizDragStart = { x: 0, y: 0 };
+let rizPanStart = { x: 0, y: 0 };
+let rizSceneG = null; // the <g> that holds all content and gets scaled
+
+function initRizoma() {
+  const obs = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting && rizNodes.length === 0) buildRizoma();
+  }, { threshold: 0.1 });
+  obs.observe(document.getElementById('s-rizoma'));
+}
+
+function getRizFontSizes() {
+  const isFS = document.getElementById('s-riz-container').classList.contains('riz-fullscreen-portal');
+  if (isFS) {
+    // In fullscreen, use larger fixed sizes regardless of font switcher
+    // (font switcher still adjusts via rizUpdateFontSizes if needed)
+    const style = getComputedStyle(document.getElementById('sabers-root'));
+    const baseP = parseFloat(style.getPropertyValue('--fs-node-p')) || 9;
+    const baseT = parseFloat(style.getPropertyValue('--fs-node-t')) || 8;
+    const baseSub = parseFloat(style.getPropertyValue('--fs-node-sub')) || 7;
+    // Scale up by ~1.6x for fullscreen
+    return {
+      nodeP:   Math.round(Math.max(baseP, 9) * 1.6),
+      nodeT:   Math.round(Math.max(baseT, 8) * 1.6),
+      nodeSub: Math.round(Math.max(baseSub, 7) * 1.5)
+    };
+  }
+  const style = getComputedStyle(document.getElementById('sabers-root'));
+  return {
+    nodeP:   parseFloat(style.getPropertyValue('--fs-node-p'))   || 9,
+    nodeT:   parseFloat(style.getPropertyValue('--fs-node-t'))   || 8,
+    nodeSub: parseFloat(style.getPropertyValue('--fs-node-sub')) || 7
+  };
+}
+
+/* Helper: split words into lines of max maxChars each */
+function splitIntoLines(words, maxChars) {
+  const lines = [];
+  let cur = '';
+  words.forEach(w => {
+    if (cur === '') { cur = w; }
+    else if ((cur + ' ' + w).length <= maxChars) { cur += ' ' + w; }
+    else { lines.push(cur); cur = w; }
+  });
+  if (cur) lines.push(cur);
+  return lines;
+}
+
+function buildRizoma() {
+  const canvas = document.getElementById('s-riz-canvas');
+  const svg = document.getElementById('s-svg');
+  // Force a reflow to get real dimensions (important after fullscreen switch)
+  const W = canvas.offsetWidth  || canvas.clientWidth  || 680;
+  const H = canvas.offsetHeight || canvas.clientHeight || 520;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = '';
+
+  // Reset zoom/pan on rebuild
+  rizZoom = 1; rizPanX = 0; rizPanY = 0;
+
+  const fs = getRizFontSizes();
+
+  // Defs
+  const defs = document.createElementNS('http://www.w3.org/2000/svg', 'defs');
+  defs.innerHTML = `
+    <radialGradient id="bg-grad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1a2a3a"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </radialGradient>`;
+  svg.appendChild(defs);
+
+  // Background (not part of scene so it doesn't zoom)
+  const bgRect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+  bgRect.setAttribute('width', W); bgRect.setAttribute('height', H);
+  bgRect.setAttribute('fill', 'url(#bg-grad)'); bgRect.setAttribute('id', 's-riz-bg');
+  svg.appendChild(bgRect);
+
+  // Scene group — everything that zooms/pans lives here
+  const sceneG = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  sceneG.id = 's-riz-scene';
+  svg.appendChild(sceneG);
+  rizSceneG = sceneG;
+
+  const cx = W / 2, cy = H / 2;
+  const tList = TEMES.filter(t => t !== "Missatge a les noves generacions");
+
+  // Scale radii for fullscreen vs normal
+  const isFull = document.getElementById('s-riz-container').classList.contains('riz-fullscreen-portal');
+  // Persona nodes now r=34, need bigger inner orbit; tema nodes r=18 outer orbit
+  const innerR = isFull ? Math.min(W, H) * 0.20 : Math.min(W, H) * 0.21;
+  const outerR = isFull ? Math.min(W, H) * 0.42 : Math.min(W, H) * 0.40;
+
+  const pNodes = ENT.map((e, i) => {
+    const a = (i / ENT.length) * 2 * Math.PI - Math.PI / 2;
+    return {
+      type: 'persona', id: e.id, label: e.nom.split(' ')[0], sub: e.objecte,
+      x: cx + innerR * Math.cos(a), y: cy + innerR * Math.sin(a),
+      baseX: cx + innerR * Math.cos(a), baseY: cy + innerR * Math.sin(a),
+      phase: Math.random() * Math.PI * 2, data: e
+    };
+  });
+  const tNodes = tList.map((t, i) => {
+    const a = (i / tList.length) * 2 * Math.PI - Math.PI / 2;
+    return {
+      type: 'tema', label: t, shortLabel: t.length > 15 ? t.slice(0, 13) + '…' : t,
+      x: cx + outerR * Math.cos(a), y: cy + outerR * Math.sin(a),
+      baseX: cx + outerR * Math.cos(a), baseY: cy + outerR * Math.sin(a),
+      phase: Math.random() * Math.PI * 2
+    };
+  });
+  rizNodes = [...pNodes, ...tNodes];
+
+  // Edges
+  const egG = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  egG.id = 's-eg'; sceneG.appendChild(egG);
+  rizEdges = [];
+  ENT.forEach(e => {
+    e.temes.filter(t => tList.includes(t)).forEach(t => {
+      const pn = pNodes.find(n => n.id === e.id);
+      const tn = tNodes.find(n => n.label === t);
+      if (!pn || !tn) return;
+      const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      line.setAttribute('stroke', 'rgba(77,166,216,0.13)'); line.setAttribute('stroke-width', '1.2');
+      line.dataset.pid = e.id; line.dataset.tema = t;
+      egG.appendChild(line);
+      rizEdges.push({ line, pNode: pn, tNode: tn, pid: e.id, tema: t });
+    });
+  });
+
+  // Nodes
+  const nodesG = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  sceneG.appendChild(nodesG);
+  const tip = document.getElementById('s-r-tip');
+
+  tNodes.forEach(n => {
+    const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    g.style.cursor = 'pointer'; n.g = g;
+
+    const outer = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    outer.setAttribute('r', '18'); outer.setAttribute('fill', 'rgba(255,215,0,0.05)');
+    outer.setAttribute('stroke', 'rgba(255,215,0,0.28)'); outer.setAttribute('stroke-width', '1');
+    const inner = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    inner.setAttribute('r', '9'); inner.setAttribute('fill', '#ffd700');
+    inner.setAttribute('fill-opacity', '0.8'); n.innerCircle = inner;
+
+    // Label below: split into up to 2 lines if > 12 chars
+    const words = n.label.split(' ');
+    const lines = splitIntoLines(words, 14);
+    const lineH = parseFloat(fs.nodeT) * 1.25;
+    const boxH  = lines.length * lineH + 4;
+    const boxW  = Math.max(...lines.map(l => l.length)) * parseFloat(fs.nodeT) * 0.62 + 10;
+    const startY = 24; // top of text, below circle (r=18)
+
+    const txBg = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    txBg.setAttribute('rx', '3'); txBg.setAttribute('fill', 'rgba(8,12,18,0.82)');
+    txBg.setAttribute('x', -(boxW/2)); txBg.setAttribute('y', startY - 1);
+    txBg.setAttribute('width', boxW); txBg.setAttribute('height', boxH);
+    n.labelBg = txBg;
+
+    const tx = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    tx.setAttribute('text-anchor', 'middle');
+    tx.setAttribute('font-size', fs.nodeT);
+    tx.setAttribute('fill', 'rgba(255,255,255,0.92)');
+    tx.setAttribute('font-family', 'Open Sans,Arial,sans-serif');
+    n.labelEl = tx;
+    lines.forEach((line, i) => {
+      const ts = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+      ts.setAttribute('x', '0');
+      ts.setAttribute('dy', i === 0 ? (startY + lineH - 2) + '' : lineH + '');
+      ts.textContent = line;
+      tx.appendChild(ts);
+    });
+
+    g.appendChild(outer); g.appendChild(inner); g.appendChild(txBg); g.appendChild(tx);
+    g.addEventListener('mouseenter', ev => {
+      const ps = ENT.filter(e => e.temes.includes(n.label)).map(e => e.nom.split(' ')[0]);
+      showTip(ev, canvas, `<strong>${n.label}</strong>${ps.join(' · ')}`);
+    });
+    g.addEventListener('mouseleave', () => tip.style.display = 'none');
+    g.addEventListener('click', ev => { ev.stopPropagation(); selectTema(n.label); });
+    nodesG.appendChild(g);
+  });
+
+  pNodes.forEach(n => {
+    const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    g.style.cursor = 'pointer'; n.g = g;
+
+    // Pulse ring (bigger to match larger circle)
+    const pulse = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    pulse.setAttribute('r', '44'); pulse.setAttribute('fill', 'rgba(77,166,216,0.04)');
+    pulse.setAttribute('stroke', 'rgba(77,166,216,0.1)'); pulse.setAttribute('stroke-width', '1');
+    n.pulse = pulse;
+
+    // Main circle — made bigger (r=34) so text fits inside
+    const outer = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    outer.setAttribute('r', '34'); outer.setAttribute('fill', 'rgba(77,166,216,0.18)');
+    outer.setAttribute('stroke', '#4da6d8'); outer.setAttribute('stroke-width', '1.8');
+    n.outerCircle = outer;
+
+    // ── TEXT INSIDE THE CIRCLE: nom de l'objecte ──
+    // Split object name into up to 2 lines inside the circle
+    const objWords = n.sub.split(' ');
+    const objLines = splitIntoLines(objWords, 11); // max ~11 chars per line inside circle
+    const fzSub = parseFloat(fs.nodeSub) + 0.5; // slightly larger than before
+    const objLineH = fzSub * 1.3;
+    const totalObjH = objLines.length * objLineH;
+    // Vertical centering inside circle
+    const objStartDy = -(totalObjH / 2) + fzSub * 0.8;
+
+    const subTx = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    subTx.setAttribute('text-anchor', 'middle');
+    subTx.setAttribute('font-size', fzSub);
+    subTx.setAttribute('fill', 'rgba(200,236,252,0.85)');
+    subTx.setAttribute('font-family', 'Open Sans,Arial,sans-serif');
+    n.subEl = subTx;
+    objLines.forEach((line, i) => {
+      const ts = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+      ts.setAttribute('x', '0');
+      ts.setAttribute('dy', i === 0 ? objStartDy + '' : objLineH + '');
+      ts.textContent = line;
+      subTx.appendChild(ts);
+    });
+
+    // ── TEXT BELOW THE CIRCLE: nom complet de l'entrevistat ──
+    const fzP = parseFloat(fs.nodeP);
+    const fullName = n.data.nom; // nom complet (Josep Mª Teixidó, etc.)
+    const nameWords = fullName.split(' ');
+    const nameLines = splitIntoLines(nameWords, 16);
+    const nameLineH = fzP * 1.28;
+    const nameTotalH = nameLines.length * nameLineH + 4;
+    const nameStartY = 38; // just below r=34 circle
+    const nameBoxW = Math.max(...nameLines.map(l => l.length)) * fzP * 0.63 + 14;
+
+    const nameBg = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    nameBg.setAttribute('rx', '3'); nameBg.setAttribute('fill', 'rgba(8,12,18,0.82)');
+    nameBg.setAttribute('x', -(nameBoxW / 2)); nameBg.setAttribute('y', nameStartY - 1);
+    nameBg.setAttribute('width', nameBoxW); nameBg.setAttribute('height', nameTotalH);
+    n.labelBg = nameBg;
+
+    const nameTx = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    nameTx.setAttribute('text-anchor', 'middle');
+    nameTx.setAttribute('font-size', fzP);
+    nameTx.setAttribute('fill', '#a8d8f0');
+    nameTx.setAttribute('font-weight', '700');
+    nameTx.setAttribute('font-family', 'Open Sans,Arial,sans-serif');
+    n.labelEl = nameTx;
+    nameLines.forEach((line, i) => {
+      const ts = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+      ts.setAttribute('x', '0');
+      ts.setAttribute('dy', i === 0 ? (nameStartY + nameLineH - 2) + '' : nameLineH + '');
+      ts.textContent = line;
+      nameTx.appendChild(ts);
+    });
+
+    g.appendChild(pulse); g.appendChild(outer); g.appendChild(subTx);
+    g.appendChild(nameBg); g.appendChild(nameTx);
+
+    g.addEventListener('mouseenter', ev => showTip(ev, canvas, `<strong>${n.data.nom}</strong>${n.data.objecte} · ${n.data.edat||''}`));
+    g.addEventListener('mouseleave', () => tip.style.display = 'none');
+    g.addEventListener('click', ev => { ev.stopPropagation(); selectPersona(n.data); });
+    nodesG.appendChild(g);
+  });
+
+  // ── Zoom & Pan event listeners ──
+  svg.addEventListener('wheel', rizOnWheel, { passive: false });
+  svg.addEventListener('mousedown', rizOnMouseDown);
+  svg.addEventListener('mousemove', rizOnMouseMove);
+  svg.addEventListener('mouseup', rizOnMouseUp);
+  svg.addEventListener('mouseleave', rizOnMouseUp);
+  svg.addEventListener('touchstart', rizOnTouchStart, { passive: false });
+  svg.addEventListener('touchmove', rizOnTouchMove, { passive: false });
+  svg.addEventListener('touchend', rizOnMouseUp);
+
+  // Animate float
+  let t0 = null;
+  function animate(ts) {
+    if (!t0) t0 = ts;
+    const t = (ts - t0) * 0.001;
+    rizNodes.forEach(n => {
+      const dx = Math.sin(t * 0.4 + n.phase) * 3;
+      const dy = Math.cos(t * 0.3 + n.phase * 1.3) * 2;
+      n.x = n.baseX + dx; n.y = n.baseY + dy;
+      if (n.g) n.g.setAttribute('transform', `translate(${n.x},${n.y})`);
+      if (n.pulse) {
+        const ps = 30 + Math.sin(t * 1.5 + n.phase) * 4;
+        n.pulse.setAttribute('r', ps);
+        n.pulse.setAttribute('fill-opacity', 0.03 + 0.03 * Math.sin(t * 1.5 + n.phase));
+      }
+    });
+    rizEdges.forEach(e => {
+      e.line.setAttribute('x1', e.pNode.x); e.line.setAttribute('y1', e.pNode.y);
+      e.line.setAttribute('x2', e.tNode.x); e.line.setAttribute('y2', e.tNode.y);
+    });
+    rizAnimFrame = requestAnimationFrame(animate);
+  }
+  rizAnimFrame = requestAnimationFrame(animate);
+}
+
+function showTip(ev, canvas, html) {
+  const tip = document.getElementById('s-r-tip');
+  const r = canvas.getBoundingClientRect();
+  tip.style.display = 'block';
+  tip.style.left = (ev.clientX - r.left + 14) + 'px';
+  tip.style.top  = (ev.clientY - r.top  + 14) + 'px';
+  tip.innerHTML = html;
+}
+
+function applyRizTransform() {
+  if (!rizSceneG) return;
+  const canvas = document.getElementById('s-riz-canvas');
+  const W = canvas.offsetWidth || 680;
+  const H = canvas.offsetHeight || 520;
+  // Allow panning proportional to zoom and canvas size
+  const maxPanX = (W * rizZoom) * 0.6;
+  const maxPanY = (H * rizZoom) * 0.6;
+  rizPanX = Math.max(-maxPanX, Math.min(maxPanX, rizPanX));
+  rizPanY = Math.max(-maxPanY, Math.min(maxPanY, rizPanY));
+  rizSceneG.setAttribute('transform', `translate(${rizPanX}, ${rizPanY}) scale(${rizZoom})`);
+  // Update SVG background to cover full canvas regardless of transform
+  const bg = document.getElementById('s-riz-bg');
+  if (bg) { bg.setAttribute('width', W); bg.setAttribute('height', H); }
+}
+
+function rizOnWheel(ev) {
+  ev.preventDefault();
+  const delta = ev.deltaY < 0 ? 1.12 : 0.89;
+  rizZoom = Math.max(0.3, Math.min(5, rizZoom * delta));
+  applyRizTransform();
+}
+
+let rizPinchDist0 = null;
+let rizPinchZoom0 = 1;
+function rizOnTouchStart(ev) {
+  if (ev.touches.length === 2) {
+    rizPinchDist0 = Math.hypot(ev.touches[0].clientX - ev.touches[1].clientX, ev.touches[0].clientY - ev.touches[1].clientY);
+    rizPinchZoom0 = rizZoom;
+  } else if (ev.touches.length === 1) {
+    rizIsDragging = true;
+    rizDragStart = { x: ev.touches[0].clientX, y: ev.touches[0].clientY };
+    rizPanStart  = { x: rizPanX, y: rizPanY };
+  }
+}
+function rizOnTouchMove(ev) {
+  ev.preventDefault();
+  if (ev.touches.length === 2 && rizPinchDist0) {
+    const d = Math.hypot(ev.touches[0].clientX - ev.touches[1].clientX, ev.touches[0].clientY - ev.touches[1].clientY);
+    rizZoom = Math.max(0.3, Math.min(5, rizPinchZoom0 * (d / rizPinchDist0)));
+    applyRizTransform();
+  } else if (ev.touches.length === 1 && rizIsDragging) {
+    rizPanX = rizPanStart.x + (ev.touches[0].clientX - rizDragStart.x);
+    rizPanY = rizPanStart.y + (ev.touches[0].clientY - rizDragStart.y);
+    applyRizTransform();
+  }
+}
+
+function rizOnMouseDown(ev) {
+  rizIsDragging = true;
+  rizDragStart = { x: ev.clientX, y: ev.clientY };
+  rizPanStart  = { x: rizPanX, y: rizPanY };
+  document.getElementById('s-svg').style.cursor = 'grabbing';
+}
+function rizOnMouseMove(ev) {
+  if (!rizIsDragging) return;
+  rizPanX = rizPanStart.x + (ev.clientX - rizDragStart.x);
+  rizPanY = rizPanStart.y + (ev.clientY - rizDragStart.y);
+  applyRizTransform();
+}
+function rizOnMouseUp() {
+  rizIsDragging = false;
+  const s = document.getElementById('s-svg');
+  if (s) s.style.cursor = 'default';
+}
+
+// Update node text sizes when font changes (called by setFontSize)
+function rizUpdateFontSizes() {
+  if (rizNodes.length === 0) return;
+  const fs = getRizFontSizes();
+  rizNodes.forEach(n => {
+    if (!n.labelEl) return;
+    if (n.type === 'persona') {
+      const fzP = parseFloat(fs.nodeP);
+      const fzSub = parseFloat(fs.nodeSub) + 0.5;
+      // Update object name inside circle
+      if (n.subEl) n.subEl.setAttribute('font-size', fzSub);
+      // Update full name below circle
+      n.labelEl.setAttribute('font-size', fzP);
+      // Resize name background
+      if (n.labelBg) {
+        const fullName = n.data.nom;
+        const nameLines = splitIntoLines(fullName.split(' '), 16);
+        const nameBoxW = Math.max(...nameLines.map(l => l.length)) * fzP * 0.63 + 14;
+        const nameTotalH = nameLines.length * (fzP * 1.28) + 4;
+        n.labelBg.setAttribute('x', -(nameBoxW / 2));
+        n.labelBg.setAttribute('width', nameBoxW);
+        n.labelBg.setAttribute('height', nameTotalH);
+      }
+    } else {
+      // Tema node
+      const fzT = parseFloat(fs.nodeT);
+      n.labelEl.setAttribute('font-size', fzT);
+      if (n.labelBg) {
+        const lines = splitIntoLines(n.label.split(' '), 14);
+        const boxW = Math.max(...lines.map(l => l.length)) * fzT * 0.65 + 12;
+        const boxH = lines.length * (fzT * 1.25) + 4;
+        n.labelBg.setAttribute('x', -(boxW / 2));
+        n.labelBg.setAttribute('width', boxW);
+        n.labelBg.setAttribute('height', boxH);
+      }
+    }
+  });
+}
+
+/* ── helper: dim/undim all nodes ── */
+function dimAllNodes(exceptIds) {
+  // exceptIds: array of node g elements to keep bright
+  rizNodes.forEach(n => {
+    if (!n.g) return;
+    const keep = exceptIds.includes(n.g);
+    n.g.setAttribute('opacity', keep ? '1' : '0.18');
+  });
+  // Also dim edges not involved
+}
+
+function undimAllNodes() {
+  rizNodes.forEach(n => { if (n.g) n.g.setAttribute('opacity', '1'); });
+}
+
+function resetEdges() {
+  rizEdges.forEach(e => {
+    e.line.setAttribute('stroke', 'rgba(77,166,216,0.13)');
+    e.line.setAttribute('stroke-width', '1.2');
+    e.line.removeAttribute('stroke-opacity');
+  });
+  rizNodes.forEach(n => {
+    if (n.outerCircle) {
+      n.outerCircle.setAttribute('fill', 'rgba(77,166,216,0.18)');
+      n.outerCircle.setAttribute('stroke', '#4da6d8');
+      n.outerCircle.setAttribute('stroke-width', '1.8');
+    }
+    if (n.innerCircle) n.innerCircle.setAttribute('fill-opacity', '0.8');
+  });
+  undimAllNodes();
+  // Hide the fullscreen video drawer if open
+  const drawer = document.getElementById('s-riz-video-drawer');
+  if (drawer) drawer.style.display = 'none';
+}
+
+function selectPersona(e) {
+  resetEdges();
+
+  // Collect connected tema nodes
+  const connectedTemaLabels = e.temes.filter(t => TEMES.includes(t) && t !== "Missatge a les noves generacions");
+  const brightGs = [];
+
+  // Highlight edges
+  rizEdges.forEach(ed => {
+    if (ed.pid === e.id) {
+      ed.line.setAttribute('stroke', '#4da6d8');
+      ed.line.setAttribute('stroke-width', '3');
+      ed.line.setAttribute('stroke-opacity', '0.9');
+    }
+  });
+
+  // Bright nodes: this persona + connected tema nodes
+  const pn = rizNodes.find(n => n.type === 'persona' && n.id === e.id);
+  if (pn) {
+    brightGs.push(pn.g);
+    if (pn.outerCircle) {
+      pn.outerCircle.setAttribute('fill', 'rgba(77,166,216,0.5)');
+      pn.outerCircle.setAttribute('stroke', '#7cc4e8');
+      pn.outerCircle.setAttribute('stroke-width', '3');
+    }
+  }
+  connectedTemaLabels.forEach(label => {
+    const tn = rizNodes.find(n => n.type === 'tema' && n.label === label);
+    if (tn) brightGs.push(tn.g);
+  });
+  dimAllNodes(brightGs);
+
+  // Panel HTML
+  const caps = e.caps.map(c => `
+    <div class="s-p-cap">
+      <div class="s-p-cap-row">
+        <div class="s-p-cap-play"><div class="s-play-tri"></div></div>
+        <div class="s-p-cap-n">${c.t}</div>
+      </div>
+    </div>`).join('');
+  const temes = e.temes.map(t => `<span class="s-chip">${t}</span>`).join('');
+  document.getElementById('s-riz-panel').innerHTML = `
+    <div class="s-panel-name">${e.nom}</div>
+    <div class="s-panel-obj">${e.objecte}${e.edat && e.edat !== '—' ? ' · ' + e.edat : ''}</div>
+    <div class="s-panel-sec">Temàtiques (${e.temes.length})</div>
+    <div style="margin-bottom:10px;">${temes}</div>
+    <div class="s-panel-sec">Càpsules de vídeo (${e.caps.length})</div>
+    ${caps}`;
+
+  // If fullscreen: also show video drawer at bottom of canvas
+  if (rizFullscreen) showVideoDrawer(e.nom, e.objecte, e.caps, '#4da6d8');
+}
+
+function selectTema(t) {
+  resetEdges();
+
+  const pers = ENT.filter(e => e.temes.includes(t));
+  const brightGs = [];
+
+  // Highlight edges
+  rizEdges.forEach(ed => {
+    if (ed.tema === t) {
+      ed.line.setAttribute('stroke', '#ffd700');
+      ed.line.setAttribute('stroke-width', '3');
+      ed.line.setAttribute('stroke-opacity', '0.9');
+    }
+  });
+
+  // Bright: this tema node + connected persona nodes
+  const tn = rizNodes.find(n => n.type === 'tema' && n.label === t);
+  if (tn) {
+    brightGs.push(tn.g);
+    if (tn.innerCircle) tn.innerCircle.setAttribute('fill-opacity', '1');
+  }
+  pers.forEach(ep => {
+    const pn = rizNodes.find(n => n.type === 'persona' && n.id === ep.id);
+    if (pn) brightGs.push(pn.g);
+  });
+  dimAllNodes(brightGs);
+
+  const persHTML = pers.map(ep => `
+    <div class="s-p-cap" onclick="selectPersona(ENT.find(x=>x.id===${ep.id}))" style="cursor:pointer;">
+      <div class="s-p-cap-row">
+        <div class="s-p-cap-play"><div class="s-play-tri"></div></div>
+        <div>
+          <div class="s-p-cap-n">${ep.nom}</div>
+          <div style="font-size:10px;color:rgba(255,255,255,0.4);margin-top:1px;">${ep.objecte} → clica per veure càpsules</div>
+        </div>
+      </div>
+    </div>`).join('');
+  document.getElementById('s-riz-panel').innerHTML = `
+    <div class="s-panel-name">${t}</div>
+    <div class="s-panel-obj">Temàtica</div>
+    <div class="s-panel-sec">Persones que en parlen (${pers.length})</div>
+    ${persHTML}`;
+
+  // Fullscreen video drawer: aggregate all caps for this tema
+  if (rizFullscreen) {
+    const allCaps = [];
+    pers.forEach(ep => {
+      const cap = ep.caps.find(c => c.tema === t);
+      if (cap) allCaps.push({...cap, persona: ep.nom});
+    });
+    showVideoDrawer(t, 'Temàtica', allCaps, '#ffd700');
+  }
+}
+
+/* ════════ FULLSCREEN VIDEO DRAWER ════════ */
+function showVideoDrawer(title, subtitle, caps, accentColor) {
+  let drawer = document.getElementById('s-riz-video-drawer');
+  if (!drawer) {
+    drawer = document.createElement('div');
+    drawer.id = 's-riz-video-drawer';
+    drawer.className = 's-riz-video-drawer';
+    document.getElementById('s-riz-canvas').appendChild(drawer);
+  }
+  drawer.style.display = 'block';
+  drawer.style.setProperty('--drawer-accent', accentColor);
+  drawer.innerHTML = `
+    <div class="s-rvd-header">
+      <div>
+        <div class="s-rvd-title">${title}</div>
+        <div class="s-rvd-sub">${subtitle}</div>
+      </div>
+      <button class="s-rvd-close" onclick="document.getElementById('s-riz-video-drawer').style.display='none';undimAllNodes()">✕</button>
+    </div>
+    <div class="s-rvd-grid">
+      ${caps.map((c, i) => `
+        <div class="s-rvd-cap">
+          <div class="s-rvd-thumb">
+            <div class="s-rvd-play"><div class="s-play-tri" style="border-left-color:#fff;border-top-width:10px;border-bottom-width:10px;border-left-width:17px;"></div></div>
+            <div class="s-rvd-num">${String(i+1).padStart(2,'0')}</div>
+          </div>
+          <div class="s-rvd-info">
+            <div class="s-rvd-name">${c.t}</div>
+            ${c.persona ? `<div class="s-rvd-per">${c.persona}</div>` : ''}
+          </div>
+        </div>`).join('')}
+    </div>`;
+}
+
+/* ════════════════════ NAV SCROLL ════════════════════ */
+window.addEventListener('scroll', () => {
+  const sections = ['s-inici','s-entrevistats','s-objectes','s-capsules','s-rizoma','s-educacio','s-memoria'];
+  const navLinks = document.querySelectorAll('#s-nav a');
+  let current = '';
+  sections.forEach(id => {
+    const sec = document.getElementById(id);
+    if (sec && window.scrollY >= sec.offsetTop - 80) current = id;
+  });
+  navLinks.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+  });
+}, { passive: true });
+
+/* ════════════════════ FONT SIZE ════════════════════ */
+function setFontSize(size) {
+  const root = document.getElementById('sabers-root');
+  root.classList.remove('fs-small','fs-normal','fs-large','fs-xlarge');
+  root.classList.add('fs-' + size);
+  document.querySelectorAll('.s-font-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.size === size);
+  });
+  // Update rizoma node labels to match new font size
+  requestAnimationFrame(rizUpdateFontSizes);
+  try { localStorage.setItem('sabers-font', size); } catch(e) {}
+}
+
+/* ════════════════════ RIZOMA FULLSCREEN (portal al body) ════════════════════ */
+let rizFullscreen = false;
+let rizOrigParent = null;
+let rizOrigNextSibling = null;
+
+function rizToggleFullscreen() {
+  const container = document.getElementById('s-riz-container');
+  const btn = document.getElementById('s-riz-fs-btn');
+  const placeholder = document.getElementById('s-riz-placeholder');
+  rizFullscreen = !rizFullscreen;
+
+  if (rizFullscreen) {
+    // Save original DOM position
+    rizOrigParent = container.parentNode;
+    rizOrigNextSibling = container.nextSibling;
+    // Move to body to escape any containing block (max-width, overflow, transform)
+    document.body.appendChild(container);
+    container.classList.add('riz-fullscreen-portal');
+    placeholder.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+    btn.innerHTML = `<svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M5 1H1v4h1.5V2.5H5V1zm6 0v1.5h2.5V5H15V1h-4zm-6 9.5H2.5V13H1v3h4v-1.5H2.5V13H5v-1.5zM10.5 13V11H15v4h-3v-1.5h1.5V13h-3z"/></svg> Tancar`;
+    // Add zoom controls
+    if (!document.getElementById('s-riz-zoom-ctrls')) {
+      const zc = document.createElement('div');
+      zc.id = 's-riz-zoom-ctrls';
+      zc.className = 's-riz-zoom-ctrls';
+      zc.innerHTML = `
+        <button class="s-riz-z-btn" onclick="rizZoomBy(1.25)" title="Ampliar">＋</button>
+        <button class="s-riz-z-btn" id="s-riz-z-pct">100%</button>
+        <button class="s-riz-z-btn" onclick="rizZoomBy(0.8)" title="Reduir">－</button>
+        <button class="s-riz-z-btn" onclick="rizZoomReset()" title="Restablir vista">⌂</button>`;
+      document.getElementById('s-riz-canvas').appendChild(zc);
+    }
+  } else {
+    // Restore to original position
+    container.classList.remove('riz-fullscreen-portal');
+    if (rizOrigParent) {
+      if (rizOrigNextSibling) {
+        rizOrigParent.insertBefore(container, rizOrigNextSibling);
+      } else {
+        rizOrigParent.appendChild(container);
+      }
+    }
+    placeholder.style.display = 'none';
+    document.body.style.overflow = '';
+    btn.innerHTML = `<svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M1 1h4v1.5H2.5V4H1V1zm10 0h4v3h-1.5V2.5H11V1zM1 12h1.5v1.5H4V15H1v-3zm11.5 1.5V12H14v3h-3v-1.5h1.5z"/></svg> Pantalla completa`;
+    const zc = document.getElementById('s-riz-zoom-ctrls');
+    if (zc) zc.remove();
+    const drawer = document.getElementById('s-riz-video-drawer');
+    if (drawer) drawer.remove();
+  }
+
+  // Rebuild to fit new canvas dimensions after DOM move
+  rizNodes = []; rizEdges = []; rizSceneG = null;
+  if (rizAnimFrame) { cancelAnimationFrame(rizAnimFrame); rizAnimFrame = null; }
+  // Double rAF ensures browser has computed new layout
+  requestAnimationFrame(() => requestAnimationFrame(buildRizoma));
+}
+
+function rizZoomBy(factor) {
+  rizZoom = Math.max(0.3, Math.min(6, rizZoom * factor));
+  applyRizTransform();
+  const pct = document.getElementById('s-riz-z-pct');
+  if (pct) pct.textContent = Math.round(rizZoom * 100) + '%';
+}
+
+function rizZoomReset() {
+  rizZoom = 1; rizPanX = 0; rizPanY = 0;
+  applyRizTransform();
+  const pct = document.getElementById('s-riz-z-pct');
+  if (pct) pct.textContent = '100%';
+}
+
+function rizReset() {
+  resetEdges(); // already calls undimAllNodes and hides drawer
+  rizZoomReset();
+  document.getElementById('s-riz-panel').innerHTML = '<div class="empty">Clica sobre qualsevol node per veure les connexions i les càpsules associades.</div>';
+}
+
+// Close fullscreen with Escape
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && rizFullscreen) rizToggleFullscreen();
+});
+
+/* ════════════════════ EDU FILTER ════════════════════ */
+function eduFilter() {
+  const dest  = document.getElementById('s-ef-dest').value;
+  const tipus = document.getElementById('s-ef-tipus').value;
+  const tema  = document.getElementById('s-ef-tema').value;
+  let count = 0;
+
+  document.querySelectorAll('#s-mat-all .s-mat-item').forEach(item => {
+    const d = item.dataset.dest  || '';
+    const t = item.dataset.tipus || '';
+    const m = item.dataset.tema  || '';
+
+    const matchDest  = !dest  || d.includes(dest);
+    const matchTipus = !tipus || t.includes(tipus);
+    const matchTema  = !tema  || m.includes(tema);
+
+    const show = matchDest && matchTipus && matchTema;
+    item.style.display = show ? '' : 'none';
+    if (show) count++;
+  });
+
+  const noRes = document.getElementById('s-edu-nores');
+  noRes.style.display = count === 0 ? '' : 'none';
+  const cnt = document.getElementById('s-ef-count');
+  cnt.textContent = count > 0 ? `${count} material${count !== 1 ? 's' : ''}` : '';
+}
+
+function eduClear() {
+  document.getElementById('s-ef-dest').value  = '';
+  document.getElementById('s-ef-tipus').value = '';
+  document.getElementById('s-ef-tema').value  = '';
+  eduFilter();
+}
+const memForm = document.getElementById('s-mem-form');
+if (memForm) {
+  memForm.addEventListener('submit', async function(ev) {
+    ev.preventDefault();
+    const btn = document.getElementById('s-submit-btn');
+    btn.textContent = 'Enviant...';
+    btn.disabled = true;
+    try {
+      const res = await fetch(memForm.action, {
+        method: 'POST',
+        body: new FormData(memForm),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        memForm.style.display = 'none';
+        document.getElementById('s-success-msg').style.display = 'block';
+      } else {
+        btn.textContent = 'Error. Torna-ho a intentar.';
+        btn.disabled = false;
+      }
+    } catch {
+      btn.textContent = 'Error de connexió.';
+      btn.disabled = false;
+    }
+  });
+}
+
+/* ════════════════════ MODAL ════════════════════ */
+function sCloseModal(ev) { if (ev.target.id === 's-modal-ov') sCloseModalBtn(); }
+function sCloseModalBtn() { document.getElementById('s-modal-ov').classList.remove('open'); }
+
+/* ════════════════════ START ════════════════════ */
+(function() {
+  try {
+    const saved = localStorage.getItem('sabers-font');
+    if (saved) setFontSize(saved);
+  } catch(e) {}
+})();
+init();
+</script>
+</body>
+</html>
